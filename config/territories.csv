@@ -1,0 +1,7 @@
+territory,gbd_region,poverty_mean,poverty_sd,median_age,population_thousand_reported,poverty_survey_year,poverty_source
+Martinique,AMR-B,0.190,,46,355,,
+Guadeloupe,AMR-B,0.192,,44,380,,
+Reunion,EUR-B/AFR-D hybrid,0.390,,38,870,,
+French Guiana,AMR-B,0.533,,25,287,,
+Mayotte,AFR-D,0.770,,17,305,,
+France,EUR-B,0.144,,42,63500,,

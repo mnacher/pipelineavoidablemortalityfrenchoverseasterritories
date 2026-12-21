@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite the article and this archive."
+title: "Reproducibility package: NB/SCB/GA decomposition of avoidable premature mortality, French overseas territories"
+authors:
+  - family-names: Nacher
+    given-names: Mathieu
+  - family-names: Drame
+    given-names: Moustapha
+  - family-names: Ferdynus
+    given-names: Cyril
+  - family-names: Adenis
+    given-names: Antoine
+# AUTHORS: verify names/ORCIDs, then add the DOI after Zenodo deposit.
+doi: "10.5281/zenodo.XXXXXXX"
+version: "1.0.0"
+date-released: "2026-XX-XX"
