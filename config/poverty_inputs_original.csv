@@ -1,0 +1,7 @@
+territory,poverty_rate,poverty_sd,note
+Martinique,0.19,0.015,"inputs of the first submission; Martinique and Guadeloupe correspond to the local-threshold rates, the others to national-threshold rates"
+Guadeloupe,0.192,0.015,"inputs of the first submission; Martinique and Guadeloupe correspond to the local-threshold rates, the others to national-threshold rates"
+Reunion,0.39,0.02,"inputs of the first submission; Martinique and Guadeloupe correspond to the local-threshold rates, the others to national-threshold rates"
+French Guiana,0.533,0.03,"inputs of the first submission; Martinique and Guadeloupe correspond to the local-threshold rates, the others to national-threshold rates"
+Mayotte,0.77,0.04,"inputs of the first submission; Martinique and Guadeloupe correspond to the local-threshold rates, the others to national-threshold rates"
+France,0.144,0.01,"inputs of the first submission; Martinique and Guadeloupe correspond to the local-threshold rates, the others to national-threshold rates"

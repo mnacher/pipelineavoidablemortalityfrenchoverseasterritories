@@ -1,0 +1,13 @@
+cause_group,share
+Infectious,0.1
+Cancers,0.168
+Metabolic,0.064
+Mental,0.003
+Nervous,0.017
+Circulatory,0.222
+Respiratory,0.031
+Digestive,0.032
+Renal,0.007
+Perinatal,0.048
+External,0.277
+COVID19,0.031

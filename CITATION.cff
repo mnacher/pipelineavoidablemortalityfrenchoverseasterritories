@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-message: "If you use this package, please cite the article and this archive."
-title: "Reproducibility package: NB/SCB/GA decomposition of avoidable premature mortality, French overseas territories"
+message: "If you use this pipeline, please cite the article and this repository."
+title: "NB/SCB/residual decomposition of avoidable premature mortality in five French overseas territories: analysis pipeline v2"
 authors:
   - family-names: Nacher
     given-names: Mathieu
@@ -10,7 +10,7 @@ authors:
     given-names: Cyril
   - family-names: Adenis
     given-names: Antoine
-# AUTHORS: verify names/ORCIDs, then add the DOI after Zenodo deposit.
-doi: "10.5281/zenodo.XXXXXXX"
-version: "1.0.0"
-date-released: "2026-XX-XX"
+version: "2.0"
+date-released: "2026-12-22"
+repository-code: "https://github.com/mnacher/pipelineavoidablemortalityfrenchoverseasterritories"
+# AUTHORS: add the Zenodo DOI and the licence once chosen.

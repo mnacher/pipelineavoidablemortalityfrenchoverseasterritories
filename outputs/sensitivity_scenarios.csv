@@ -1,0 +1,55 @@
+scenario,territory,nbscb_pct,lo,hi,B_pct,ratio,ratio_lo,ratio_hi
+V0 main analysis,Martinique,44.487,39.895,49.053,8.053,1.823,1.532,2.163
+V0 main analysis,Guadeloupe,44.394,39.854,48.891,8.455,1.709,1.435,2.034
+V0 main analysis,Reunion,44.136,39.8,48.486,11.221,1.907,1.608,2.258
+V0 main analysis,French Guiana,58.912,53.514,64.413,19.151,2.272,1.925,2.689
+V0 main analysis,Mayotte,62.422,56.868,68.278,23.265,2.765,2.343,3.258
+V0 main analysis,France,26.996,23.308,30.659,1.701,,,
+V1 fixed original weights,Martinique,44.175,39.52,48.799,8.564,1.671,1.408,1.972
+V1 fixed original weights,Guadeloupe,44.394,39.73,49.0,8.826,1.577,1.333,1.868
+V1 fixed original weights,Reunion,47.754,42.876,52.6,11.646,1.904,1.611,2.249
+V1 fixed original weights,French Guiana,59.21,53.551,64.959,19.607,2.108,1.791,2.482
+V1 fixed original weights,Mayotte,64.766,58.928,70.846,23.011,2.648,2.256,3.108
+V1 fixed original weights,France,29.232,25.476,32.934,1.973,,,
+V2 chlordecone +2.0 pp (Antilles),Martinique,46.487,41.895,51.053,8.053,1.905,1.606,2.254
+V2 chlordecone +2.0 pp (Antilles),Guadeloupe,46.394,41.854,50.891,8.455,1.786,1.504,2.121
+V2 chlordecone +2.0 pp (Antilles),Reunion,44.136,39.8,48.486,11.221,1.907,1.608,2.258
+V2 chlordecone +2.0 pp (Antilles),French Guiana,58.912,53.514,64.413,19.151,2.272,1.925,2.689
+V2 chlordecone +2.0 pp (Antilles),Mayotte,62.422,56.868,68.278,23.265,2.765,2.343,3.258
+V2 chlordecone +2.0 pp (Antilles),France,26.996,23.308,30.659,1.701,,,
+V3 poverty inputs of first submission,Martinique,41.069,36.64,45.494,4.635,1.68,1.406,1.999
+V3 poverty inputs of first submission,Guadeloupe,40.712,36.304,45.073,4.773,1.564,1.311,1.868
+V3 poverty inputs of first submission,Reunion,43.335,39.032,47.647,10.42,1.869,1.575,2.213
+V3 poverty inputs of first submission,French Guiana,59.017,53.618,64.524,19.256,2.272,1.925,2.689
+V3 poverty inputs of first submission,Mayotte,62.422,56.868,68.278,23.265,2.76,2.339,3.252
+V3 poverty inputs of first submission,France,27.045,23.363,30.711,1.749,,,
+V4 poverty SD x2,Martinique,44.484,39.767,49.246,8.049,1.823,1.526,2.167
+V4 poverty SD x2,Guadeloupe,44.391,39.671,49.088,8.452,1.709,1.431,2.04
+V4 poverty SD x2,Reunion,44.142,39.472,48.936,11.227,1.907,1.597,2.27
+V4 poverty SD x2,French Guiana,58.874,52.416,65.511,19.113,2.271,1.897,2.711
+V4 poverty SD x2,Mayotte,62.406,55.778,69.559,23.249,2.765,2.31,3.304
+V4 poverty SD x2,France,26.997,23.296,30.677,1.702,,,
+V5 alpha x0.8,Martinique,42.877,38.406,47.336,6.442,1.78,1.492,2.117
+V5 alpha x0.8,Guadeloupe,42.703,38.264,47.132,6.764,1.665,1.397,1.986
+V5 alpha x0.8,Reunion,41.892,37.701,46.073,8.977,1.833,1.542,2.175
+V5 alpha x0.8,French Guiana,55.16,50.147,60.241,15.399,2.155,1.823,2.555
+V5 alpha x0.8,Mayotte,58.027,52.994,63.32,18.869,2.604,2.205,3.069
+V5 alpha x0.8,France,26.656,22.982,30.308,1.361,,,
+V6 alpha x1.2,Martinique,46.098,41.415,50.796,9.663,1.865,1.57,2.209
+V6 alpha x1.2,Guadeloupe,46.085,41.427,50.697,10.146,1.752,1.476,2.081
+V6 alpha x1.2,Reunion,46.38,41.848,50.948,13.465,1.979,1.669,2.341
+V6 alpha x1.2,French Guiana,62.568,56.768,68.49,22.807,2.383,2.019,2.812
+V6 alpha x1.2,Mayotte,66.699,60.566,73.176,27.541,2.918,2.467,3.443
+V6 alpha x1.2,France,27.336,23.642,31.015,2.041,,,
+V7 weights with GBD e(x) YLL,Martinique,44.107,39.536,48.664,8.074,1.832,1.534,2.175
+V7 weights with GBD e(x) YLL,Guadeloupe,44.071,39.55,48.592,8.477,1.719,1.443,2.048
+V7 weights with GBD e(x) YLL,Reunion,43.416,39.06,47.757,11.225,1.901,1.599,2.252
+V7 weights with GBD e(x) YLL,French Guiana,57.017,51.798,62.315,18.972,2.228,1.883,2.634
+V7 weights with GBD e(x) YLL,Mayotte,61.551,55.672,67.716,23.654,2.763,2.33,3.27
+V7 weights with GBD e(x) YLL,France,26.646,23.008,30.288,1.701,,,
+V8 common alpha bounds,Martinique,44.744,40.155,49.328,8.309,1.728,1.459,2.037
+V8 common alpha bounds,Guadeloupe,44.665,40.121,49.168,8.726,1.62,1.367,1.921
+V8 common alpha bounds,Reunion,43.848,39.529,48.181,10.933,1.785,1.512,2.103
+V8 common alpha bounds,French Guiana,53.783,48.941,58.745,14.022,1.955,1.662,2.304
+V8 common alpha bounds,Mayotte,59.216,53.969,64.729,20.059,2.472,2.107,2.896
+V8 common alpha bounds,France,28.634,24.9,32.35,3.339,,,

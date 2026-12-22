@@ -1,0 +1,13 @@
+cause_group,slope_yll_per100k_per_10pp_poverty,pearson_r,mean_yll_france,slope_as_pct_of_france_per_10pp,assumed_alpha_midpoint_mean_overseas,rank_observed_slope_pct,rank_assumed_alpha
+Infectious,56.172,0.635,96.945,57.942,0.38,3,3
+Cancers,-33.517,-0.382,1976.566,-1.696,0.189,10,12
+Metabolic,71.204,0.964,128.35,55.476,0.467,4,2
+Mental,-13.028,-0.394,147.492,-8.833,0.597,12,1
+Nervous,17.236,0.749,185.257,9.304,0.225,8,9
+Circulatory,160.578,0.968,686.65,23.386,0.348,7,4
+Respiratory,42.644,0.901,155.148,27.486,0.248,6,8
+Digestive,-10.379,-0.28,277.913,-3.734,0.225,11,9
+Renal,17.068,0.961,28.172,60.586,0.214,2,11
+Perinatal,46.938,0.758,162.664,28.856,0.311,5,5
+External,-10.002,-0.055,940.317,-1.064,0.269,9,7
+COVID19,21.348,0.8,25.702,83.058,0.294,1,6

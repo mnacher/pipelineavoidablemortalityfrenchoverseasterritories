@@ -1,12 +1,19 @@
 #!/usr/bin/env bash
-# Full pipeline. Requires data/ inputs and config/{parameters,age_inputs}.csv completed (see README).
+# Rebuild every number, table and figure. Raw files are NOT redistributed (CepiDc and INSEE terms): download them as
+# described in README.md and give their paths below, or skip steps 00-01 (the parsed CSVs in data/ are included).
 set -euo pipefail
 cd "$(dirname "$0")"
-python tests/test_model_synthetic.py
-python tests/verify_manuscript_numbers.py
-python scripts/01_build_yll.py
-python scripts/02_run_montecarlo.py
-python scripts/03_costs.py
-python scripts/06_figure2_combined.py
-# AUTHORS: add the scripts that draw Figures 1 and 3 and Tables 1-3 / S1-S2 here.
-# optional: python scripts/04_sensitivity_age_profile.py   # needs data/population_age_fractions_alt_*.csv
+# Optional: raw inputs
+#   CEPIDC_ANTILLES_GUYANE  CepiDc export, Guadeloupe + Martinique + French Guiana (xlsx)
+#   CEPIDC_REUNION_MAYOTTE  CepiDc export, Reunion + Mayotte (xlsx)
+#   CEPIDC_FRANCE           CepiDc export, mainland France (xlsx)
+#   INSEE_POP               INSEE 'estim-pop-dep-sexe-aq-1975-2025.xlsx'
+if [[ -n "${CEPIDC_ANTILLES_GUYANE:-}" && -n "${CEPIDC_REUNION_MAYOTTE:-}" && -n "${CEPIDC_FRANCE:-}" ]]; then
+  python3 -I scripts/00_parse_cepidc_raw.py "$CEPIDC_ANTILLES_GUYANE" "$CEPIDC_REUNION_MAYOTTE" "$CEPIDC_FRANCE"
+fi
+if [[ -n "${INSEE_POP:-}" ]]; then python3 -I scripts/01_extract_insee_population.py "$INSEE_POP"; fi
+mkdir -p outputs
+for s in 02_observed_weights 03_run_model 04_sensitivity 05_slope_check 06_figures 07_french_guiana_restricted; do
+  echo "== $s"; python3 -I scripts/$s.py
+done
+python3 -I tests/test_pipeline.py

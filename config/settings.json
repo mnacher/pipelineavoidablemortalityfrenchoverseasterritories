@@ -1,8 +1,10 @@
 {
-  "n_draws": 10000,
-  "seed": null,
-  "vsly_eur": 135000,
-  "poverty_draw_handling": "resample",
-  "clip_fraction_to_unit_interval": true,
-  "_AUTHORS": "Set 'seed' to the value used for the published results and confirm the two handling options below against your original code. Reviewer 1 (2.5) asked whether poverty draws were truncated to [0,1] and the fraction clipped."
+ "n_draws": 10000,
+ "seed": 42,
+ "vsly_eur": 135000,
+ "first_year": 2001,
+ "last_year": 2023,
+ "poverty_draw": "Normal(mean, sd) clipped to [0,1]",
+ "fraction_clip": "clipped to [0,1]",
+ "random_streams": "numpy default_rng([seed, k]), k = position of the territory in _common.TERRITORIES"
 }

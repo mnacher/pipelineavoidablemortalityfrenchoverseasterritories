@@ -1,0 +1,7 @@
+territory,poverty_rate_pct,population_thousand,median_age,yll_std_per100k,yll_period
+Martinique,33.0,355,46,8800,2001-2023
+Guadeloupe,34.0,380,44,8266,2001-2023
+Reunion,42.0,870,38,9277,2001-2023
+French Guiana,53.0,287,25,8282,2001-2023
+Mayotte,77.0,305,17,9513,2011-2023 (as labelled in the first submission)
+France,14.0,63500,42,7995,2001-2023

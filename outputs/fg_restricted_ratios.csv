@@ -1,0 +1,13 @@
+cause_group,chapter_deaths,whole_headings_deaths,coverage_weighted_deaths,ratio_whole,ratio_weighted
+Infectious,875.0,464.0,565.1,0.5303,0.6458
+Cancers,2490.0,1357.0,1472.46,0.545,0.5913
+Metabolic,550.0,338.0,363.44,0.6145,0.6608
+Mental,213.0,126.0,131.0,0.5915,0.615
+Nervous,364.0,0.0,9.87,0.0,0.0271
+Circulatory,2044.0,1133.0,1337.39,0.5543,0.6543
+Respiratory,395.0,227.0,314.36,0.5747,0.7958
+Digestive,492.0,11.0,219.87,0.0224,0.4469
+Renal,165.0,0.0,87.8,0.0,0.5321
+Perinatal,674.0,674.0,674.0,1.0,1.0
+External,2573.0,434.0,2509.5,0.1687,0.9753
+COVID19,227.0,0.0,74.91,0.0,0.33

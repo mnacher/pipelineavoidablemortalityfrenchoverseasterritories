@@ -1,0 +1,7 @@
+territory,poverty_rate,poverty_sd,reference_year,threshold,source,sd_status
+Martinique,0.33,0.015,2017,national (60% of national median living standard),"Insee Premiere no. 1804 (2020), figure 2 (Budget de famille 2017); Mayotte: Insee gives 74-78%",SD assumed by the authors (not a published standard error)
+Guadeloupe,0.34,0.015,2017,national (60% of national median living standard),"Insee Premiere no. 1804 (2020), figure 2 (Budget de famille 2017); Mayotte: Insee gives 74-78%",SD assumed by the authors (not a published standard error)
+Reunion,0.42,0.02,2017,national (60% of national median living standard),"Insee Premiere no. 1804 (2020), figure 2 (Budget de famille 2017); Mayotte: Insee gives 74-78%",SD assumed by the authors (not a published standard error)
+French Guiana,0.53,0.03,2017,national (60% of national median living standard),"Insee Premiere no. 1804 (2020), figure 2 (Budget de famille 2017); Mayotte: Insee gives 74-78%",SD assumed by the authors (not a published standard error)
+Mayotte,0.77,0.04,2017,national (60% of national median living standard),"Insee Premiere no. 1804 (2020), figure 2 (Budget de famille 2017); Mayotte: Insee gives 74-78%",SD assumed by the authors (not a published standard error)
+France,0.14,0.01,2017,national (60% of national median living standard),"Insee Premiere no. 1804 (2020), figure 2 (Budget de famille 2017); Mayotte: Insee gives 74-78%",SD assumed by the authors (not a published standard error)
