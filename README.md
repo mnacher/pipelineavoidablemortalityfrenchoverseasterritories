@@ -92,4 +92,4 @@ The three territories Martinique, Guadeloupe and Reunion are indistinguishable i
 Parameter ranges are assumptions; poverty SDs are assumed; a single poverty value per territory for 2001-2023; YLL levels are frozen; chapter-level groups
 overcount avoidable deaths; Mayotte death registration is incomplete; the model allocates, it does not estimate intervention effects.
 
-Licence: not yet chosen (AUTHORS). Zenodo DOI: to be added.
+Licence: MIT (see `LICENSE`). Archived version: https://doi.org/10.5281/zenodo.25571356

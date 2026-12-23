@@ -13,4 +13,5 @@ authors:
 version: "2.0"
 date-released: "2026-12-22"
 repository-code: "https://github.com/mnacher/pipelineavoidablemortalityfrenchoverseasterritories"
-# AUTHORS: add the Zenodo DOI and the licence once chosen.
+doi: "10.5281/zenodo.25571356"
+license: MIT
