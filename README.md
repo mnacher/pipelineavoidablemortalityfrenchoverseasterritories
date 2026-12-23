@@ -51,6 +51,16 @@ hold; v2 keeps the file as it is and the manuscript now describes it. Scenario V
 NB+SCB then becomes 44.7 / 44.7 / 43.8 / 53.8 / 59.2 % (Martinique ... Mayotte) and 28.6 % for France, i.e. part of the French Guiana and Mayotte
 excess in the main analysis comes from the territory-specific alpha assumption, not from poverty alone.
 
+**Common base ranges, France Component A (round 2, second reviewer-driven check).** Scenarios V9 (base bounds identical in all territories), V10
+(base and alpha bounds identical) and V11a/V11b (mainland France base bounds x0.8 / x1.2) isolate how much of the gradient is built into the region-specific parameter
+ranges. With common base and alpha bounds (V10): 43.1 / 43.6 / 44.3 / 50.3 / 54.8 % (Martinique ... Mayotte); French Guiana and Mayotte stay 6-12 points above the other three,
+but mainland France, given the same common ranges, rises to 36.7 % and the ratios fall to x1.24-1.79. Scaling France's base ranges by 0.8 / 1.2 moves France to 21.9 / 32.1 %
+(Martinique ratio x2.24 / x1.54): the ratios depend strongly on the France parameter profile.
+
+**Labels.** AMR-B, EUR-A and AFR-D are the WHO comparative-risk-assessment subregion names (Ezzati et al. 2004), used here as *proxy profile labels assigned by the
+authors*; they are not official WHO or GBD classifications of these territories. Mainland France belongs to the WHO subregion EUR-A (the September script called
+its parameters "EUR-B"); the numerical ranges are the authors' own assumptions, not WHO EUR-A estimates.
+
 ## Run
 
 ```
@@ -64,7 +74,7 @@ pip install -r requirements.txt
 | 01 | `01_extract_insee_population.py` | `data/insee_population_cepidc_classes_2001_2023.csv` (needs INSEE `estim-pop-dep-sexe-aq-1975-2025.xlsx`) |
 | 02 | `02_observed_weights.py` | observed group YLL and weights (primary: years lost to age 75; `_ex`: GBD e(x), scenario V7) |
 | 03 | `03_run_model.py` | Table 1, Table 2, Table 3, regression |
-| 04 | `04_sensitivity.py` | V0-V8 scenarios (internal codes, not the manuscript's Tables S1-S9), same random streams |
+| 04 | `04_sensitivity.py` | V0-V11 scenarios (internal codes, not the manuscript's Tables S1-S9), same random streams |
 | 05 | `05_slope_check.py` | observed cross-territory slope per cause group vs assumed alpha |
 | 06 | `06_figures.py` | Figures 2 and 3 |
 | 07 | `07_french_guiana_restricted.py` | French Guiana chapter-level vs OECD/Eurostat-restricted definition (Supplementary Table S8); heading-level deaths from the CepiDc French Guiana shortlist export |

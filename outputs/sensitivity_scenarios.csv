@@ -53,3 +53,27 @@ V8 common alpha bounds,Reunion,43.848,39.529,48.181,10.933,1.785,1.512,2.103
 V8 common alpha bounds,French Guiana,53.783,48.941,58.745,14.022,1.955,1.662,2.304
 V8 common alpha bounds,Mayotte,59.216,53.969,64.729,20.059,2.472,2.107,2.896
 V8 common alpha bounds,France,28.634,24.9,32.35,3.339,,,
+V9 common base bounds,Martinique,42.839,38.556,47.129,8.053,1.352,1.147,1.587
+V9 common base bounds,Guadeloupe,43.35,39.067,47.584,8.455,1.285,1.091,1.512
+V9 common base bounds,Reunion,44.623,40.275,49.007,11.221,1.485,1.262,1.741
+V9 common base bounds,French Guiana,55.561,50.122,61.14,19.287,1.65,1.402,1.941
+V9 common base bounds,Mayotte,58.459,52.821,64.47,24.121,1.994,1.693,2.342
+V9 common base bounds,France,35.03,30.646,39.41,1.701,,,
+V10 common base and alpha bounds,Martinique,43.096,38.817,47.403,8.309,1.299,1.105,1.519
+V10 common base and alpha bounds,Guadeloupe,43.621,39.335,47.867,8.726,1.235,1.051,1.447
+V10 common base and alpha bounds,Reunion,44.335,40.01,48.687,10.933,1.409,1.202,1.647
+V10 common base and alpha bounds,French Guiana,50.304,45.505,55.232,14.03,1.427,1.217,1.672
+V10 common base and alpha bounds,Mayotte,54.821,49.613,60.384,20.483,1.786,1.525,2.086
+V10 common base and alpha bounds,France,36.668,32.218,41.108,3.339,,,
+V11a France base x0.8,Martinique,44.487,39.895,49.053,8.053,2.243,1.887,2.657
+V11a France base x0.8,Guadeloupe,44.394,39.854,48.891,8.455,2.103,1.769,2.498
+V11a France base x0.8,Reunion,44.136,39.8,48.486,11.221,2.346,1.981,2.774
+V11a France base x0.8,French Guiana,58.912,53.514,64.413,19.151,2.796,2.372,3.307
+V11a France base x0.8,Mayotte,62.422,56.868,68.278,23.265,3.402,2.885,4.004
+V11a France base x0.8,France,21.937,18.976,24.881,1.701,,,
+V11b France base x1.2,Martinique,44.487,39.895,49.053,8.053,1.536,1.289,1.824
+V11b France base x1.2,Guadeloupe,44.394,39.854,48.891,8.455,1.439,1.208,1.715
+V11b France base x1.2,Reunion,44.136,39.8,48.486,11.221,1.606,1.352,1.903
+V11b France base x1.2,French Guiana,58.912,53.514,64.413,19.151,1.914,1.62,2.268
+V11b France base x1.2,Mayotte,62.422,56.868,68.278,23.265,2.329,1.972,2.747
+V11b France base x1.2,France,32.055,27.641,36.436,1.701,,,

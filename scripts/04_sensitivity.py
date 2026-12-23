@@ -11,6 +11,9 @@ V4  assumed poverty standard deviations multiplied by 2
 V5  alpha bounds multiplied by 0.8
 V6  alpha bounds multiplied by 1.2
 V8  alpha bounds identical in all territories (simple mean of the six territory-specific bounds; the config file has territory-specific alpha bounds, see README)
+V9  base(g) bounds identical in all territories (simple mean of the six territory-specific bounds); alpha unchanged. Isolates the part of the gradient that comes from the region-specific base ranges
+V10 base(g) and alpha(g) bounds both identical in all territories: only the cause mix (observed weights), the poverty rate and the YLL rates differ
+V11a, V11b  mainland France base(g) bounds multiplied by 0.8 / 1.2 (France Component A -20% / +20%); all territories' ratios use this France draw
 V7  weights from observed deaths, YLL counted with GBD 2019 frontier life expectancy e(x) instead of years lost to age 75
 Output: outputs/sensitivity_scenarios.csv
 """
@@ -30,6 +33,20 @@ for c in ["alpha_lo", "alpha_hi"]:
     m = sum(par[t][c] for t in TERRITORIES) / len(TERRITORIES)
     for t in TERRITORIES:
         par_common[t][c] = m
+def common(cols):
+    pc = {t: d.copy() for t, d in par.items()}
+    for c in cols:
+        m = sum(par[t][c] for t in TERRITORIES) / len(TERRITORIES)
+        for t in TERRITORIES:
+            pc[t][c] = m
+    return pc
+par_common_base = common(["base_lo", "base_hi"])
+par_common_both = common(["base_lo", "base_hi", "alpha_lo", "alpha_hi"])
+def france_base(k):
+    pf = {t: d.copy() for t, d in par.items()}
+    for c in ["base_lo", "base_hi"]:
+        pf["France"][c] = pf["France"][c] * k
+    return pf
 pov0 = pd.read_csv(CFG / "poverty_inputs_original.csv").set_index("territory")
 n, seed = S["n_draws"], S["seed"]
 W = {t: w_obs.loc[t].values for t in TERRITORIES}
@@ -44,6 +61,10 @@ scen = {
     "V6 alpha x1.2": dict(w=W, pov=pov, kw=dict(alpha_scale=1.2)),
     "V7 weights with GBD e(x) YLL": dict(w=W_ex, pov=pov),
     "V8 common alpha bounds": dict(w=W, pov=pov, par=par_common),
+    "V9 common base bounds": dict(w=W, pov=pov, par=par_common_base),
+    "V10 common base and alpha bounds": dict(w=W, pov=pov, par=par_common_both),
+    "V11a France base x0.8": dict(w=W, pov=pov, par=france_base(0.8)),
+    "V11b France base x1.2": dict(w=W, pov=pov, par=france_base(1.2)),
 }
 rows = []
 for name, sc in scen.items():
