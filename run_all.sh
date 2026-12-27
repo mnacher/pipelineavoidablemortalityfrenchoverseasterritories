@@ -13,7 +13,7 @@ if [[ -n "${CEPIDC_ANTILLES_GUYANE:-}" && -n "${CEPIDC_REUNION_MAYOTTE:-}" && -n
 fi
 if [[ -n "${INSEE_POP:-}" ]]; then python3 -I scripts/01_extract_insee_population.py "$INSEE_POP"; fi
 mkdir -p outputs
-for s in 02_observed_weights 03_run_model 04_sensitivity 05_slope_check 06_figures 07_french_guiana_restricted; do
+for s in 02_observed_weights 03_run_model 04_sensitivity 05_slope_check 06_figures 07_french_guiana_restricted 09_restricted_outcome 08_supplementary_workbook; do
   echo "== $s"; python3 -I scripts/$s.py
 done
 python3 -I tests/test_pipeline.py

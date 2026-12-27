@@ -3,8 +3,11 @@
 Input  : the three CepiDc xlsx extracts (sheet 'Donnees'), downloaded by the authors from the CepiDc
          open-data query tool: underlying cause of death, European shortlist (2012), counts of deaths
          ('Effectifs de deces'), by year of death, place of residence, 10-year age class, sex and cause.
-Output : data/cepidc_chapter_deaths_by_group.csv  (territory, year, age_class, cause_group, deaths)
-         Only chapter-level headings of the twelve cause groups, ages < 75, both sexes added, 2001-2023.
+Output : data/cepidc_chapter_deaths_by_group.csv      (territory, year, age_class, cause_group, deaths), both sexes added
+         data/cepidc_chapter_deaths_by_group_sex.csv  (territory, year, age_class, sex, cause_group, deaths)  [v3]
+         data/cepidc_shortlist_deaths_by_heading.csv  (territory, year, age_class, code, heading, deaths), every heading of
+             the 2012 European shortlist (parents and sub-headings), both sexes, ages < 75  [v3; used by step 09]
+         Only chapter-level headings of the twelve cause groups, ages < 75, 2001-2023. Place = region of residence.
 
 Usage  : python scripts/00_parse_cepidc_raw.py FILE_GUADELOUPE_MARTINIQUE_GUYANE.xlsx FILE_REUNION_MAYOTTE.xlsx FILE_MAINLAND.xlsx
 """
@@ -46,6 +49,20 @@ def main(paths):
     out = (d.groupby(["territory", "year", "age", "cause_group"], as_index=False)["n"].sum(min_count=1)
              .rename(columns={"age": "age_class", "n": "deaths"}))
     out.to_csv(DATA / "cepidc_chapter_deaths_by_group.csv", index=False)
+    sx = (d.assign(sex=d.sexe.map({"Hommes": "Men", "Femmes": "Women"}))
+            .groupby(["territory", "year", "age", "sex", "cause_group"], as_index=False)["n"].sum(min_count=1)
+            .rename(columns={"age": "age_class", "n": "deaths"}))
+    sx.to_csv(DATA / "cepidc_chapter_deaths_by_group_sex.csv", index=False)
+    # every shortlist heading (v3): for the OECD/Eurostat-restricted outcome of step 09
+    allh = pd.concat([read(p) for p in paths], ignore_index=True)
+    allh["code"] = allh.cause.astype(str).str.extract(r"^(\d+(?:\.\d+)*)\.?\s")[0]
+    allh = allh[allh.code.notna() & allh.indicateur.eq("Effectifs de décès") & allh.age.isin(AGES)
+                & allh.sexe.isin(["Hommes", "Femmes"]) & allh.year.between(2001, 2023)].copy()
+    allh["territory"] = allh.place.map(TERR)
+    allh["n"] = pd.to_numeric(allh.n, errors="coerce")
+    hh = (allh.groupby(["territory", "year", "age", "code"], as_index=False).agg(deaths=("n", "sum"), heading=("cause", "first"))
+              .rename(columns={"age": "age_class"}))
+    hh.to_csv(DATA / "cepidc_shortlist_deaths_by_heading.csv", index=False)
     print(out.groupby("territory").year.agg(["min", "max"]), "\nrows:", len(out))
 
 

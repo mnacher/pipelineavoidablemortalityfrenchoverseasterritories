@@ -1,0 +1,1501 @@
+territory,year,age_class,sex,population
+France,2001,0-24,Men,9589960.0
+France,2001,25-34,Men,4155194.0
+France,2001,35-44,Men,4268326.0
+France,2001,45-54,Men,4170906.0
+France,2001,55-64,Men,2691097.0
+France,2001,65-74,Men,2315931.0
+France,2001,0-24,Women,9230033.0
+France,2001,25-34,Women,4175203.0
+France,2001,35-44,Women,4367106.0
+France,2001,45-54,Women,4239656.0
+France,2001,55-64,Women,2817504.0
+France,2001,65-74,Women,2865860.0
+France,2002,0-24,Men,9637073.0
+France,2002,25-34,Men,4095052.0
+France,2002,35-44,Men,4288159.0
+France,2002,45-54,Men,4174092.0
+France,2002,55-64,Men,2809433.0
+France,2002,65-74,Men,2320630.0
+France,2002,0-24,Women,9283810.0
+France,2002,25-34,Women,4115469.0
+France,2002,35-44,Women,4385872.0
+France,2002,45-54,Women,4267505.0
+France,2002,55-64,Women,2933290.0
+France,2002,65-74,Women,2858771.0
+France,2003,0-24,Men,9672406.0
+France,2003,25-34,Men,4060391.0
+France,2003,35-44,Men,4294060.0
+France,2003,45-54,Men,4160150.0
+France,2003,55-64,Men,2950214.0
+France,2003,65-74,Men,2322119.0
+France,2003,0-24,Women,9324310.0
+France,2003,25-34,Women,4080277.0
+France,2003,35-44,Women,4391360.0
+France,2003,45-54,Women,4276867.0
+France,2003,55-64,Women,3074485.0
+France,2003,65-74,Women,2848474.0
+France,2004,0-24,Men,9714390.0
+France,2004,25-34,Men,4020949.0
+France,2004,35-44,Men,4305227.0
+France,2004,45-54,Men,4137134.0
+France,2004,55-64,Men,3095351.0
+France,2004,65-74,Men,2320308.0
+France,2004,0-24,Women,9367545.0
+France,2004,25-34,Women,4044178.0
+France,2004,35-44,Women,4399041.0
+France,2004,45-54,Women,4278739.0
+France,2004,55-64,Women,3221795.0
+France,2004,65-74,Women,2832288.0
+France,2005,0-24,Men,9758820.0
+France,2005,25-34,Men,3984032.0
+France,2005,35-44,Men,4309727.0
+France,2005,45-54,Men,4127581.0
+France,2005,55-64,Men,3234666.0
+France,2005,65-74,Men,2322797.0
+France,2005,0-24,Women,9406367.0
+France,2005,25-34,Women,4016666.0
+France,2005,35-44,Women,4401076.0
+France,2005,45-54,Women,4288196.0
+France,2005,55-64,Women,3369133.0
+France,2005,65-74,Women,2821526.0
+France,2006,0-24,Men,9787108.0
+France,2006,25-34,Men,3964639.0
+France,2006,35-44,Men,4314661.0
+France,2006,45-54,Men,4114649.0
+France,2006,55-64,Men,3388790.0
+France,2006,65-74,Men,2300026.0
+France,2006,0-24,Women,9424372.0
+France,2006,25-34,Women,4008127.0
+France,2006,35-44,Women,4404954.0
+France,2006,45-54,Women,4290938.0
+France,2006,55-64,Women,3538660.0
+France,2006,65-74,Women,2776815.0
+France,2007,0-24,Men,9802044.0
+France,2007,25-34,Men,3941579.0
+France,2007,35-44,Men,4337515.0
+France,2007,45-54,Men,4130813.0
+France,2007,55-64,Men,3533166.0
+France,2007,65-74,Men,2269631.0
+France,2007,0-24,Women,9425534.0
+France,2007,25-34,Women,3987348.0
+France,2007,35-44,Women,4421747.0
+France,2007,45-54,Women,4308798.0
+France,2007,55-64,Women,3698402.0
+France,2007,65-74,Women,2712349.0
+France,2008,0-24,Men,9801904.0
+France,2008,25-34,Men,3902659.0
+France,2008,35-44,Men,4366265.0
+France,2008,45-54,Men,4133625.0
+France,2008,55-64,Men,3654405.0
+France,2008,65-74,Men,2264949.0
+France,2008,0-24,Women,9422458.0
+France,2008,25-34,Women,3956856.0
+France,2008,35-44,Women,4439846.0
+France,2008,45-54,Women,4313195.0
+France,2008,55-64,Women,3842736.0
+France,2008,65-74,Women,2674488.0
+France,2009,0-24,Men,9830836.0
+France,2009,25-34,Men,3850243.0
+France,2009,35-44,Men,4368323.0
+France,2009,45-54,Men,4158916.0
+France,2009,55-64,Men,3746928.0
+France,2009,65-74,Men,2282579.0
+France,2009,0-24,Women,9450214.0
+France,2009,25-34,Women,3912570.0
+France,2009,35-44,Women,4434284.0
+France,2009,45-54,Women,4337779.0
+France,2009,55-64,Women,3954192.0
+France,2009,65-74,Women,2669269.0
+France,2010,0-24,Men,9850257.0
+France,2010,25-34,Men,3826668.0
+France,2010,35-44,Men,4341197.0
+France,2010,45-54,Men,4184942.0
+France,2010,55-64,Men,3836914.0
+France,2010,65-74,Men,2297567.0
+France,2010,0-24,Women,9468495.0
+France,2010,25-34,Women,3899428.0
+France,2010,35-44,Women,4395622.0
+France,2010,45-54,Women,4359698.0
+France,2010,55-64,Women,4062148.0
+France,2010,65-74,Women,2666200.0
+France,2011,0-24,Men,9863714.0
+France,2011,25-34,Men,3834842.0
+France,2011,35-44,Men,4296010.0
+France,2011,45-54,Men,4211719.0
+France,2011,55-64,Men,3920427.0
+France,2011,65-74,Men,2323372.0
+France,2011,0-24,Women,9472713.0
+France,2011,25-34,Women,3916368.0
+France,2011,35-44,Women,4345728.0
+France,2011,45-54,Women,4373014.0
+France,2011,55-64,Women,4168586.0
+France,2011,65-74,Women,2675739.0
+France,2012,0-24,Men,9855928.0
+France,2012,25-34,Men,3859052.0
+France,2012,35-44,Men,4241488.0
+France,2012,45-54,Men,4236887.0
+France,2012,55-64,Men,3921844.0
+France,2012,65-74,Men,2436843.0
+France,2012,0-24,Women,9468553.0
+France,2012,25-34,Women,3950565.0
+France,2012,35-44,Women,4291369.0
+France,2012,45-54,Women,4390894.0
+France,2012,55-64,Women,4186679.0
+France,2012,65-74,Women,2784217.0
+France,2013,0-24,Men,9876130.0
+France,2013,25-34,Men,3864603.0
+France,2013,35-44,Men,4212135.0
+France,2013,45-54,Men,4248266.0
+France,2013,55-64,Men,3912408.0
+France,2013,65-74,Men,2567868.0
+France,2013,0-24,Women,9475277.0
+France,2013,25-34,Women,3965990.0
+France,2013,35-44,Women,4258565.0
+France,2013,45-54,Women,4393400.0
+France,2013,55-64,Women,4189166.0
+France,2013,65-74,Women,2915051.0
+France,2014,0-24,Men,9883371.0
+France,2014,25-34,Men,3874895.0
+France,2014,35-44,Men,4174269.0
+France,2014,45-54,Men,4263197.0
+France,2014,55-64,Men,3901877.0
+France,2014,65-74,Men,2703280.0
+France,2014,0-24,Women,9477594.0
+France,2014,25-34,Women,3986222.0
+France,2014,35-44,Women,4222755.0
+France,2014,45-54,Women,4405970.0
+France,2014,55-64,Women,4188654.0
+France,2014,65-74,Women,3052876.0
+France,2015,0-24,Men,9880787.0
+France,2015,25-34,Men,3870086.0
+France,2015,35-44,Men,4133953.0
+France,2015,45-54,Men,4269037.0
+France,2015,55-64,Men,3896088.0
+France,2015,65-74,Men,2830555.0
+France,2015,0-24,Women,9477721.0
+France,2015,25-34,Women,3993237.0
+France,2015,35-44,Women,4195681.0
+France,2015,45-54,Women,4402722.0
+France,2015,55-64,Women,4192793.0
+France,2015,65-74,Women,3190369.0
+France,2016,0-24,Men,9855389.0
+France,2016,25-34,Men,3835942.0
+France,2016,35-44,Men,4104224.0
+France,2016,45-54,Men,4276327.0
+France,2016,55-64,Men,3889165.0
+France,2016,65-74,Men,2967730.0
+France,2016,0-24,Women,9448549.0
+France,2016,25-34,Women,3965023.0
+France,2016,35-44,Women,4185880.0
+France,2016,45-54,Women,4405112.0
+France,2016,55-64,Women,4192018.0
+France,2016,65-74,Women,3348617.0
+France,2017,0-24,Men,9826135.0
+France,2017,25-34,Men,3802882.0
+France,2017,35-44,Men,4071688.0
+France,2017,45-54,Men,4290984.0
+France,2017,55-64,Men,3897197.0
+France,2017,65-74,Men,3092968.0
+France,2017,0-24,Women,9416919.0
+France,2017,25-34,Women,3935545.0
+France,2017,35-44,Women,4167595.0
+France,2017,45-54,Women,4409133.0
+France,2017,55-64,Women,4200566.0
+France,2017,65-74,Women,3494540.0
+France,2018,0-24,Men,9815701.0
+France,2018,25-34,Men,3781014.0
+France,2018,35-44,Men,4036769.0
+France,2018,45-54,Men,4314378.0
+France,2018,55-64,Men,3901170.0
+France,2018,65-74,Men,3200122.0
+France,2018,0-24,Women,9400802.0
+France,2018,25-34,Women,3912507.0
+France,2018,35-44,Women,4148757.0
+France,2018,45-54,Women,4428081.0
+France,2018,55-64,Women,4208032.0
+France,2018,65-74,Women,3628299.0
+France,2019,0-24,Men,9835600.0
+France,2019,25-34,Men,3760477.0
+France,2019,35-44,Men,3990471.0
+France,2019,45-54,Men,4322428.0
+France,2019,55-64,Men,3935688.0
+France,2019,65-74,Men,3288040.0
+France,2019,0-24,Women,9397162.0
+France,2019,25-34,Women,3881045.0
+France,2019,35-44,Women,4120364.0
+France,2019,45-54,Women,4429712.0
+France,2019,55-64,Women,4242991.0
+France,2019,65-74,Women,3742047.0
+France,2020,0-24,Men,9821846.0
+France,2020,25-34,Men,3750233.0
+France,2020,35-44,Men,3969025.0
+France,2020,45-54,Men,4293870.0
+France,2020,55-64,Men,3971101.0
+France,2020,65-74,Men,3374234.0
+France,2020,0-24,Women,9367846.0
+France,2020,25-34,Women,3862105.0
+France,2020,35-44,Women,4114703.0
+France,2020,45-54,Women,4394206.0
+France,2020,55-64,Women,4273042.0
+France,2020,65-74,Women,3853388.0
+France,2021,0-24,Men,9810479.0
+France,2021,25-34,Men,3764414.0
+France,2021,35-44,Men,3992813.0
+France,2021,45-54,Men,4262206.0
+France,2021,55-64,Men,4006370.0
+France,2021,65-74,Men,3448779.0
+France,2021,0-24,Women,9349162.0
+France,2021,25-34,Women,3857487.0
+France,2021,35-44,Women,4149098.0
+France,2021,45-54,Women,4355897.0
+France,2021,55-64,Women,4293364.0
+France,2021,65-74,Women,3961462.0
+France,2022,0-24,Men,9810845.0
+France,2022,25-34,Men,3792963.0
+France,2022,35-44,Men,4045281.0
+France,2022,45-54,Men,4225349.0
+France,2022,55-64,Men,4042683.0
+France,2022,65-74,Men,3455473.0
+France,2022,0-24,Women,9335519.0
+France,2022,25-34,Women,3868158.0
+France,2022,35-44,Women,4213042.0
+France,2022,45-54,Women,4312874.0
+France,2022,55-64,Women,4309599.0
+France,2022,65-74,Women,3981437.0
+France,2023,0-24,Men,9785130.0
+France,2023,25-34,Men,3805736.0
+France,2023,35-44,Men,4067828.0
+France,2023,45-54,Men,4199468.0
+France,2023,55-64,Men,4059360.0
+France,2023,65-74,Men,3445387.0
+France,2023,0-24,Women,9302077.0
+France,2023,25-34,Women,3862322.0
+France,2023,35-44,Women,4244896.0
+France,2023,45-54,Women,4284117.0
+France,2023,55-64,Women,4313144.0
+France,2023,65-74,Women,3979414.0
+French Guiana,2001,0-24,Men,44129.0
+French Guiana,2001,25-34,Men,12561.0
+French Guiana,2001,35-44,Men,12224.0
+French Guiana,2001,45-54,Men,8428.0
+French Guiana,2001,55-64,Men,4202.0
+French Guiana,2001,65-74,Men,1889.0
+French Guiana,2001,0-24,Women,42978.0
+French Guiana,2001,25-34,Women,14131.0
+French Guiana,2001,35-44,Women,12224.0
+French Guiana,2001,45-54,Women,7669.0
+French Guiana,2001,55-64,Women,3566.0
+French Guiana,2001,65-74,Women,1903.0
+French Guiana,2002,0-24,Men,46141.0
+French Guiana,2002,25-34,Men,12952.0
+French Guiana,2002,35-44,Men,12736.0
+French Guiana,2002,45-54,Men,8861.0
+French Guiana,2002,55-64,Men,4530.0
+French Guiana,2002,65-74,Men,1953.0
+French Guiana,2002,0-24,Women,45341.0
+French Guiana,2002,25-34,Women,14395.0
+French Guiana,2002,35-44,Women,12870.0
+French Guiana,2002,45-54,Women,8164.0
+French Guiana,2002,55-64,Women,3815.0
+French Guiana,2002,65-74,Women,1994.0
+French Guiana,2003,0-24,Men,48279.0
+French Guiana,2003,25-34,Men,13201.0
+French Guiana,2003,35-44,Men,13300.0
+French Guiana,2003,45-54,Men,9310.0
+French Guiana,2003,55-64,Men,4816.0
+French Guiana,2003,65-74,Men,2110.0
+French Guiana,2003,0-24,Women,47756.0
+French Guiana,2003,25-34,Women,14834.0
+French Guiana,2003,35-44,Women,13278.0
+French Guiana,2003,45-54,Women,8646.0
+French Guiana,2003,55-64,Women,4142.0
+French Guiana,2003,65-74,Women,2079.0
+French Guiana,2004,0-24,Men,50550.0
+French Guiana,2004,25-34,Men,13476.0
+French Guiana,2004,35-44,Men,13798.0
+French Guiana,2004,45-54,Men,9760.0
+French Guiana,2004,55-64,Men,5193.0
+French Guiana,2004,65-74,Men,2177.0
+French Guiana,2004,0-24,Women,50228.0
+French Guiana,2004,25-34,Women,15082.0
+French Guiana,2004,35-44,Women,13849.0
+French Guiana,2004,45-54,Women,9169.0
+French Guiana,2004,55-64,Women,4493.0
+French Guiana,2004,65-74,Women,2174.0
+French Guiana,2005,0-24,Men,52297.0
+French Guiana,2005,25-34,Men,13547.0
+French Guiana,2005,35-44,Men,14009.0
+French Guiana,2005,45-54,Men,10177.0
+French Guiana,2005,55-64,Men,5504.0
+French Guiana,2005,65-74,Men,2256.0
+French Guiana,2005,0-24,Women,51783.0
+French Guiana,2005,25-34,Women,15301.0
+French Guiana,2005,35-44,Women,14317.0
+French Guiana,2005,45-54,Women,9538.0
+French Guiana,2005,55-64,Women,4785.0
+French Guiana,2005,65-74,Women,2279.0
+French Guiana,2006,0-24,Men,53847.0
+French Guiana,2006,25-34,Men,14326.0
+French Guiana,2006,35-44,Men,14067.0
+French Guiana,2006,45-54,Men,10437.0
+French Guiana,2006,55-64,Men,5700.0
+French Guiana,2006,65-74,Men,2398.0
+French Guiana,2006,0-24,Women,53460.0
+French Guiana,2006,25-34,Women,16308.0
+French Guiana,2006,35-44,Women,14929.0
+French Guiana,2006,45-54,Women,9987.0
+French Guiana,2006,55-64,Women,5058.0
+French Guiana,2006,65-74,Women,2433.0
+French Guiana,2007,0-24,Men,55248.0
+French Guiana,2007,25-34,Men,15045.0
+French Guiana,2007,35-44,Men,14873.0
+French Guiana,2007,45-54,Men,10716.0
+French Guiana,2007,55-64,Men,5992.0
+French Guiana,2007,65-74,Men,2388.0
+French Guiana,2007,0-24,Women,55543.0
+French Guiana,2007,25-34,Women,16790.0
+French Guiana,2007,35-44,Women,15232.0
+French Guiana,2007,45-54,Women,10173.0
+French Guiana,2007,55-64,Women,5383.0
+French Guiana,2007,65-74,Women,2463.0
+French Guiana,2008,0-24,Men,56573.0
+French Guiana,2008,25-34,Men,15503.0
+French Guiana,2008,35-44,Men,15289.0
+French Guiana,2008,45-54,Men,11114.0
+French Guiana,2008,55-64,Men,6356.0
+French Guiana,2008,65-74,Men,2488.0
+French Guiana,2008,0-24,Women,56456.0
+French Guiana,2008,25-34,Women,17493.0
+French Guiana,2008,35-44,Women,15650.0
+French Guiana,2008,45-54,Women,10614.0
+French Guiana,2008,55-64,Women,5851.0
+French Guiana,2008,65-74,Women,2564.0
+French Guiana,2009,0-24,Men,58336.0
+French Guiana,2009,25-34,Men,15520.0
+French Guiana,2009,35-44,Men,15004.0
+French Guiana,2009,45-54,Men,11669.0
+French Guiana,2009,55-64,Men,6687.0
+French Guiana,2009,65-74,Men,2568.0
+French Guiana,2009,0-24,Women,57610.0
+French Guiana,2009,25-34,Women,17609.0
+French Guiana,2009,35-44,Women,15889.0
+French Guiana,2009,45-54,Women,11131.0
+French Guiana,2009,55-64,Women,6220.0
+French Guiana,2009,65-74,Women,2766.0
+French Guiana,2010,0-24,Men,59583.0
+French Guiana,2010,25-34,Men,15478.0
+French Guiana,2010,35-44,Men,15150.0
+French Guiana,2010,45-54,Men,11998.0
+French Guiana,2010,55-64,Men,7112.0
+French Guiana,2010,65-74,Men,2750.0
+French Guiana,2010,0-24,Women,58214.0
+French Guiana,2010,25-34,Women,17791.0
+French Guiana,2010,35-44,Women,16100.0
+French Guiana,2010,45-54,Women,11644.0
+French Guiana,2010,55-64,Women,6677.0
+French Guiana,2010,65-74,Women,2926.0
+French Guiana,2011,0-24,Men,61287.0
+French Guiana,2011,25-34,Men,16082.0
+French Guiana,2011,35-44,Men,15739.0
+French Guiana,2011,45-54,Men,12421.0
+French Guiana,2011,55-64,Men,7541.0
+French Guiana,2011,65-74,Men,3051.0
+French Guiana,2011,0-24,Women,59423.0
+French Guiana,2011,25-34,Women,18941.0
+French Guiana,2011,35-44,Women,16556.0
+French Guiana,2011,45-54,Women,12317.0
+French Guiana,2011,55-64,Women,7186.0
+French Guiana,2011,65-74,Women,3142.0
+French Guiana,2012,0-24,Men,61238.0
+French Guiana,2012,25-34,Men,16923.0
+French Guiana,2012,35-44,Men,16369.0
+French Guiana,2012,45-54,Men,12295.0
+French Guiana,2012,55-64,Men,7771.0
+French Guiana,2012,65-74,Men,3341.0
+French Guiana,2012,0-24,Women,59226.0
+French Guiana,2012,25-34,Women,18704.0
+French Guiana,2012,35-44,Women,16686.0
+French Guiana,2012,45-54,Women,12459.0
+French Guiana,2012,55-64,Women,7422.0
+French Guiana,2012,65-74,Women,3338.0
+French Guiana,2013,0-24,Men,62150.0
+French Guiana,2013,25-34,Men,16925.0
+French Guiana,2013,35-44,Men,16505.0
+French Guiana,2013,45-54,Men,12729.0
+French Guiana,2013,55-64,Men,8162.0
+French Guiana,2013,65-74,Men,3541.0
+French Guiana,2013,0-24,Women,60072.0
+French Guiana,2013,25-34,Women,18906.0
+French Guiana,2013,35-44,Women,17120.0
+French Guiana,2013,45-54,Women,12674.0
+French Guiana,2013,55-64,Women,7795.0
+French Guiana,2013,65-74,Women,3472.0
+French Guiana,2014,0-24,Men,63900.0
+French Guiana,2014,25-34,Men,17046.0
+French Guiana,2014,35-44,Men,16996.0
+French Guiana,2014,45-54,Men,13207.0
+French Guiana,2014,55-64,Men,8584.0
+French Guiana,2014,65-74,Men,3789.0
+French Guiana,2014,0-24,Women,62511.0
+French Guiana,2014,25-34,Women,19335.0
+French Guiana,2014,35-44,Women,17771.0
+French Guiana,2014,45-54,Women,13081.0
+French Guiana,2014,55-64,Women,8310.0
+French Guiana,2014,65-74,Women,3712.0
+French Guiana,2015,0-24,Men,65201.0
+French Guiana,2015,25-34,Men,17508.0
+French Guiana,2015,35-44,Men,17424.0
+French Guiana,2015,45-54,Men,13854.0
+French Guiana,2015,55-64,Men,9086.0
+French Guiana,2015,65-74,Men,4090.0
+French Guiana,2015,0-24,Women,63879.0
+French Guiana,2015,25-34,Women,19712.0
+French Guiana,2015,35-44,Women,18394.0
+French Guiana,2015,45-54,Women,13608.0
+French Guiana,2015,55-64,Women,8766.0
+French Guiana,2015,65-74,Women,4086.0
+French Guiana,2016,0-24,Men,66311.0
+French Guiana,2016,25-34,Men,18193.0
+French Guiana,2016,35-44,Men,18317.0
+French Guiana,2016,45-54,Men,14839.0
+French Guiana,2016,55-64,Men,9689.0
+French Guiana,2016,65-74,Men,4453.0
+French Guiana,2016,0-24,Women,65261.0
+French Guiana,2016,25-34,Women,20568.0
+French Guiana,2016,35-44,Women,18988.0
+French Guiana,2016,45-54,Women,14378.0
+French Guiana,2016,55-64,Women,9409.0
+French Guiana,2016,65-74,Women,4371.0
+French Guiana,2017,0-24,Men,66063.0
+French Guiana,2017,25-34,Men,17520.0
+French Guiana,2017,35-44,Men,17175.0
+French Guiana,2017,45-54,Men,14547.0
+French Guiana,2017,55-64,Men,9948.0
+French Guiana,2017,65-74,Men,4751.0
+French Guiana,2017,0-24,Women,65790.0
+French Guiana,2017,25-34,Women,20246.0
+French Guiana,2017,35-44,Women,18702.0
+French Guiana,2017,45-54,Women,14467.0
+French Guiana,2017,55-64,Women,9866.0
+French Guiana,2017,65-74,Women,4762.0
+French Guiana,2018,0-24,Men,67367.0
+French Guiana,2018,25-34,Men,17694.0
+French Guiana,2018,35-44,Men,17663.0
+French Guiana,2018,45-54,Men,14565.0
+French Guiana,2018,55-64,Men,10175.0
+French Guiana,2018,65-74,Men,5041.0
+French Guiana,2018,0-24,Women,67797.0
+French Guiana,2018,25-34,Women,21038.0
+French Guiana,2018,35-44,Women,19295.0
+French Guiana,2018,45-54,Women,14949.0
+French Guiana,2018,55-64,Women,10166.0
+French Guiana,2018,65-74,Women,5138.0
+French Guiana,2019,0-24,Men,68461.0
+French Guiana,2019,25-34,Men,17543.0
+French Guiana,2019,35-44,Men,18029.0
+French Guiana,2019,45-54,Men,14885.0
+French Guiana,2019,55-64,Men,10655.0
+French Guiana,2019,65-74,Men,5376.0
+French Guiana,2019,0-24,Women,68830.0
+French Guiana,2019,25-34,Women,21046.0
+French Guiana,2019,35-44,Women,19670.0
+French Guiana,2019,45-54,Women,15613.0
+French Guiana,2019,55-64,Women,10602.0
+French Guiana,2019,65-74,Women,5458.0
+French Guiana,2020,0-24,Men,69205.0
+French Guiana,2020,25-34,Men,17765.0
+French Guiana,2020,35-44,Men,17572.0
+French Guiana,2020,45-54,Men,14865.0
+French Guiana,2020,55-64,Men,10843.0
+French Guiana,2020,65-74,Men,5704.0
+French Guiana,2020,0-24,Women,69624.0
+French Guiana,2020,25-34,Women,20918.0
+French Guiana,2020,35-44,Women,19873.0
+French Guiana,2020,45-54,Women,16124.0
+French Guiana,2020,55-64,Women,11038.0
+French Guiana,2020,65-74,Women,5681.0
+French Guiana,2021,0-24,Men,69194.0
+French Guiana,2021,25-34,Men,17549.0
+French Guiana,2021,35-44,Men,18047.0
+French Guiana,2021,45-54,Men,14975.0
+French Guiana,2021,55-64,Men,11061.0
+French Guiana,2021,65-74,Men,6031.0
+French Guiana,2021,0-24,Women,69352.0
+French Guiana,2021,25-34,Women,20750.0
+French Guiana,2021,35-44,Women,20269.0
+French Guiana,2021,45-54,Women,15943.0
+French Guiana,2021,55-64,Women,11372.0
+French Guiana,2021,65-74,Women,6010.0
+French Guiana,2022,0-24,Men,69204.0
+French Guiana,2022,25-34,Men,17242.0
+French Guiana,2022,35-44,Men,18020.0
+French Guiana,2022,45-54,Men,15290.0
+French Guiana,2022,55-64,Men,11256.0
+French Guiana,2022,65-74,Men,6379.0
+French Guiana,2022,0-24,Women,69079.0
+French Guiana,2022,25-34,Women,20611.0
+French Guiana,2022,35-44,Women,20749.0
+French Guiana,2022,45-54,Women,15956.0
+French Guiana,2022,55-64,Women,11675.0
+French Guiana,2022,65-74,Women,6366.0
+French Guiana,2023,0-24,Men,69015.0
+French Guiana,2023,25-34,Men,17216.0
+French Guiana,2023,35-44,Men,18068.0
+French Guiana,2023,45-54,Men,15211.0
+French Guiana,2023,55-64,Men,11696.0
+French Guiana,2023,65-74,Men,6521.0
+French Guiana,2023,0-24,Women,69059.0
+French Guiana,2023,25-34,Women,20750.0
+French Guiana,2023,35-44,Women,20935.0
+French Guiana,2023,45-54,Women,16128.0
+French Guiana,2023,55-64,Women,11939.0
+French Guiana,2023,65-74,Women,6602.0
+Guadeloupe,2001,0-24,Men,75462.0
+Guadeloupe,2001,25-34,Men,27236.0
+Guadeloupe,2001,35-44,Men,29104.0
+Guadeloupe,2001,45-54,Men,21409.0
+Guadeloupe,2001,55-64,Men,15044.0
+Guadeloupe,2001,65-74,Men,10341.0
+Guadeloupe,2001,0-24,Women,73258.0
+Guadeloupe,2001,25-34,Women,32191.0
+Guadeloupe,2001,35-44,Women,32845.0
+Guadeloupe,2001,45-54,Women,24801.0
+Guadeloupe,2001,55-64,Women,17085.0
+Guadeloupe,2001,65-74,Women,12913.0
+Guadeloupe,2002,0-24,Men,75273.0
+Guadeloupe,2002,25-34,Men,26026.0
+Guadeloupe,2002,35-44,Men,29417.0
+Guadeloupe,2002,45-54,Men,22063.0
+Guadeloupe,2002,55-64,Men,15525.0
+Guadeloupe,2002,65-74,Men,10714.0
+Guadeloupe,2002,0-24,Women,72865.0
+Guadeloupe,2002,25-34,Women,31089.0
+Guadeloupe,2002,35-44,Women,33742.0
+Guadeloupe,2002,45-54,Women,25847.0
+Guadeloupe,2002,55-64,Women,17522.0
+Guadeloupe,2002,65-74,Women,13276.0
+Guadeloupe,2003,0-24,Men,74964.0
+Guadeloupe,2003,25-34,Men,24778.0
+Guadeloupe,2003,35-44,Men,29605.0
+Guadeloupe,2003,45-54,Men,22619.0
+Guadeloupe,2003,55-64,Men,16091.0
+Guadeloupe,2003,65-74,Men,10940.0
+Guadeloupe,2003,0-24,Women,72552.0
+Guadeloupe,2003,25-34,Women,30094.0
+Guadeloupe,2003,35-44,Women,34394.0
+Guadeloupe,2003,45-54,Women,26567.0
+Guadeloupe,2003,55-64,Women,18276.0
+Guadeloupe,2003,65-74,Women,13464.0
+Guadeloupe,2004,0-24,Men,74795.0
+Guadeloupe,2004,25-34,Men,23338.0
+Guadeloupe,2004,35-44,Men,29716.0
+Guadeloupe,2004,45-54,Men,23312.0
+Guadeloupe,2004,55-64,Men,16794.0
+Guadeloupe,2004,65-74,Men,11156.0
+Guadeloupe,2004,0-24,Women,72530.0
+Guadeloupe,2004,25-34,Women,28681.0
+Guadeloupe,2004,35-44,Women,35167.0
+Guadeloupe,2004,45-54,Women,27380.0
+Guadeloupe,2004,55-64,Women,19190.0
+Guadeloupe,2004,65-74,Women,13530.0
+Guadeloupe,2005,0-24,Men,74773.0
+Guadeloupe,2005,25-34,Men,22193.0
+Guadeloupe,2005,35-44,Men,29435.0
+Guadeloupe,2005,45-54,Men,23847.0
+Guadeloupe,2005,55-64,Men,17574.0
+Guadeloupe,2005,65-74,Men,11529.0
+Guadeloupe,2005,0-24,Women,72481.0
+Guadeloupe,2005,25-34,Women,27435.0
+Guadeloupe,2005,35-44,Women,35544.0
+Guadeloupe,2005,45-54,Women,27934.0
+Guadeloupe,2005,55-64,Women,20268.0
+Guadeloupe,2005,65-74,Women,14053.0
+Guadeloupe,2006,0-24,Men,74576.0
+Guadeloupe,2006,25-34,Men,21285.0
+Guadeloupe,2006,35-44,Men,28982.0
+Guadeloupe,2006,45-54,Men,24936.0
+Guadeloupe,2006,55-64,Men,18398.0
+Guadeloupe,2006,65-74,Men,12049.0
+Guadeloupe,2006,0-24,Women,71213.0
+Guadeloupe,2006,25-34,Women,26995.0
+Guadeloupe,2006,35-44,Women,35870.0
+Guadeloupe,2006,45-54,Women,28517.0
+Guadeloupe,2006,55-64,Women,21445.0
+Guadeloupe,2006,65-74,Women,14518.0
+Guadeloupe,2007,0-24,Men,74058.0
+Guadeloupe,2007,25-34,Men,20191.0
+Guadeloupe,2007,35-44,Men,28678.0
+Guadeloupe,2007,45-54,Men,25425.0
+Guadeloupe,2007,55-64,Men,19111.0
+Guadeloupe,2007,65-74,Men,12096.0
+Guadeloupe,2007,0-24,Women,70514.0
+Guadeloupe,2007,25-34,Women,26235.0
+Guadeloupe,2007,35-44,Women,35464.0
+Guadeloupe,2007,45-54,Women,29049.0
+Guadeloupe,2007,55-64,Women,22308.0
+Guadeloupe,2007,65-74,Women,14877.0
+Guadeloupe,2008,0-24,Men,73594.0
+Guadeloupe,2008,25-34,Men,19265.0
+Guadeloupe,2008,35-44,Men,27978.0
+Guadeloupe,2008,45-54,Men,26178.0
+Guadeloupe,2008,55-64,Men,19724.0
+Guadeloupe,2008,65-74,Men,12449.0
+Guadeloupe,2008,0-24,Women,69996.0
+Guadeloupe,2008,25-34,Women,25734.0
+Guadeloupe,2008,35-44,Women,35090.0
+Guadeloupe,2008,45-54,Women,30118.0
+Guadeloupe,2008,55-64,Women,22985.0
+Guadeloupe,2008,65-74,Women,15197.0
+Guadeloupe,2009,0-24,Men,72592.0
+Guadeloupe,2009,25-34,Men,18369.0
+Guadeloupe,2009,35-44,Men,27005.0
+Guadeloupe,2009,45-54,Men,27354.0
+Guadeloupe,2009,55-64,Men,20338.0
+Guadeloupe,2009,65-74,Men,12741.0
+Guadeloupe,2009,0-24,Women,68987.0
+Guadeloupe,2009,25-34,Women,24553.0
+Guadeloupe,2009,35-44,Women,34784.0
+Guadeloupe,2009,45-54,Women,31181.0
+Guadeloupe,2009,55-64,Women,23797.0
+Guadeloupe,2009,65-74,Women,15753.0
+Guadeloupe,2010,0-24,Men,71599.0
+Guadeloupe,2010,25-34,Men,17574.0
+Guadeloupe,2010,35-44,Men,26535.0
+Guadeloupe,2010,45-54,Men,28004.0
+Guadeloupe,2010,55-64,Men,20929.0
+Guadeloupe,2010,65-74,Men,13234.0
+Guadeloupe,2010,0-24,Women,68825.0
+Guadeloupe,2010,25-34,Women,23721.0
+Guadeloupe,2010,35-44,Women,34669.0
+Guadeloupe,2010,45-54,Women,32260.0
+Guadeloupe,2010,55-64,Women,24605.0
+Guadeloupe,2010,65-74,Women,16167.0
+Guadeloupe,2011,0-24,Men,70259.0
+Guadeloupe,2011,25-34,Men,16909.0
+Guadeloupe,2011,35-44,Men,25932.0
+Guadeloupe,2011,45-54,Men,28559.0
+Guadeloupe,2011,55-64,Men,21660.0
+Guadeloupe,2011,65-74,Men,14006.0
+Guadeloupe,2011,0-24,Women,67908.0
+Guadeloupe,2011,25-34,Women,22960.0
+Guadeloupe,2011,35-44,Women,34366.0
+Guadeloupe,2011,45-54,Women,33124.0
+Guadeloupe,2011,55-64,Women,25528.0
+Guadeloupe,2011,65-74,Women,16888.0
+Guadeloupe,2012,0-24,Men,69112.0
+Guadeloupe,2012,25-34,Men,16681.0
+Guadeloupe,2012,35-44,Men,24744.0
+Guadeloupe,2012,45-54,Men,28828.0
+Guadeloupe,2012,55-64,Men,22413.0
+Guadeloupe,2012,65-74,Men,14556.0
+Guadeloupe,2012,0-24,Women,66782.0
+Guadeloupe,2012,25-34,Women,22176.0
+Guadeloupe,2012,35-44,Women,33185.0
+Guadeloupe,2012,45-54,Women,33907.0
+Guadeloupe,2012,55-64,Women,26468.0
+Guadeloupe,2012,65-74,Women,17117.0
+Guadeloupe,2013,0-24,Men,67679.0
+Guadeloupe,2013,25-34,Men,16326.0
+Guadeloupe,2013,35-44,Men,24017.0
+Guadeloupe,2013,45-54,Men,29034.0
+Guadeloupe,2013,55-64,Men,22880.0
+Guadeloupe,2013,65-74,Men,15256.0
+Guadeloupe,2013,0-24,Women,65606.0
+Guadeloupe,2013,25-34,Women,21726.0
+Guadeloupe,2013,35-44,Women,32494.0
+Guadeloupe,2013,45-54,Women,34016.0
+Guadeloupe,2013,55-64,Women,27279.0
+Guadeloupe,2013,65-74,Women,17935.0
+Guadeloupe,2014,0-24,Men,66699.0
+Guadeloupe,2014,25-34,Men,16231.0
+Guadeloupe,2014,35-44,Men,22681.0
+Guadeloupe,2014,45-54,Men,28816.0
+Guadeloupe,2014,55-64,Men,23351.0
+Guadeloupe,2014,65-74,Men,15643.0
+Guadeloupe,2014,0-24,Women,64623.0
+Guadeloupe,2014,25-34,Women,21775.0
+Guadeloupe,2014,35-44,Women,31014.0
+Guadeloupe,2014,45-54,Women,34360.0
+Guadeloupe,2014,55-64,Women,27717.0
+Guadeloupe,2014,65-74,Women,18880.0
+Guadeloupe,2015,0-24,Men,65240.0
+Guadeloupe,2015,25-34,Men,16073.0
+Guadeloupe,2015,35-44,Men,21564.0
+Guadeloupe,2015,45-54,Men,28639.0
+Guadeloupe,2015,55-64,Men,23860.0
+Guadeloupe,2015,65-74,Men,16215.0
+Guadeloupe,2015,0-24,Women,63285.0
+Guadeloupe,2015,25-34,Women,21691.0
+Guadeloupe,2015,35-44,Women,29783.0
+Guadeloupe,2015,45-54,Women,34764.0
+Guadeloupe,2015,55-64,Women,27918.0
+Guadeloupe,2015,65-74,Women,19581.0
+Guadeloupe,2016,0-24,Men,63320.0
+Guadeloupe,2016,25-34,Men,15918.0
+Guadeloupe,2016,35-44,Men,20636.0
+Guadeloupe,2016,45-54,Men,27797.0
+Guadeloupe,2016,55-64,Men,24824.0
+Guadeloupe,2016,65-74,Men,16987.0
+Guadeloupe,2016,0-24,Women,61354.0
+Guadeloupe,2016,25-34,Women,21350.0
+Guadeloupe,2016,35-44,Women,28601.0
+Guadeloupe,2016,45-54,Women,34344.0
+Guadeloupe,2016,55-64,Women,28632.0
+Guadeloupe,2016,65-74,Women,20457.0
+Guadeloupe,2017,0-24,Men,60907.0
+Guadeloupe,2017,25-34,Men,15867.0
+Guadeloupe,2017,35-44,Men,19271.0
+Guadeloupe,2017,45-54,Men,27347.0
+Guadeloupe,2017,55-64,Men,25394.0
+Guadeloupe,2017,65-74,Men,17840.0
+Guadeloupe,2017,0-24,Women,59310.0
+Guadeloupe,2017,25-34,Women,20875.0
+Guadeloupe,2017,35-44,Women,27698.0
+Guadeloupe,2017,45-54,Women,34252.0
+Guadeloupe,2017,55-64,Women,29148.0
+Guadeloupe,2017,65-74,Women,21190.0
+Guadeloupe,2018,0-24,Men,59244.0
+Guadeloupe,2018,25-34,Men,15816.0
+Guadeloupe,2018,35-44,Men,18294.0
+Guadeloupe,2018,45-54,Men,26705.0
+Guadeloupe,2018,55-64,Men,26104.0
+Guadeloupe,2018,65-74,Men,18553.0
+Guadeloupe,2018,0-24,Women,57859.0
+Guadeloupe,2018,25-34,Women,20277.0
+Guadeloupe,2018,35-44,Women,26466.0
+Guadeloupe,2018,45-54,Women,34073.0
+Guadeloupe,2018,55-64,Women,30127.0
+Guadeloupe,2018,65-74,Women,21861.0
+Guadeloupe,2019,0-24,Men,57895.0
+Guadeloupe,2019,25-34,Men,15846.0
+Guadeloupe,2019,35-44,Men,17274.0
+Guadeloupe,2019,45-54,Men,25946.0
+Guadeloupe,2019,55-64,Men,26549.0
+Guadeloupe,2019,65-74,Men,19276.0
+Guadeloupe,2019,0-24,Women,56744.0
+Guadeloupe,2019,25-34,Women,19678.0
+Guadeloupe,2019,35-44,Women,25159.0
+Guadeloupe,2019,45-54,Women,33735.0
+Guadeloupe,2019,55-64,Women,30595.0
+Guadeloupe,2019,65-74,Women,22720.0
+Guadeloupe,2020,0-24,Men,56759.0
+Guadeloupe,2020,25-34,Men,15565.0
+Guadeloupe,2020,35-44,Men,16694.0
+Guadeloupe,2020,45-54,Men,25223.0
+Guadeloupe,2020,55-64,Men,27505.0
+Guadeloupe,2020,65-74,Men,20030.0
+Guadeloupe,2020,0-24,Women,55187.0
+Guadeloupe,2020,25-34,Women,19760.0
+Guadeloupe,2020,35-44,Women,24599.0
+Guadeloupe,2020,45-54,Women,33252.0
+Guadeloupe,2020,55-64,Women,31253.0
+Guadeloupe,2020,65-74,Women,23926.0
+Guadeloupe,2021,0-24,Men,56642.0
+Guadeloupe,2021,25-34,Men,15404.0
+Guadeloupe,2021,35-44,Men,16333.0
+Guadeloupe,2021,45-54,Men,24832.0
+Guadeloupe,2021,55-64,Men,28084.0
+Guadeloupe,2021,65-74,Men,20353.0
+Guadeloupe,2021,0-24,Women,54601.0
+Guadeloupe,2021,25-34,Women,19824.0
+Guadeloupe,2021,35-44,Women,24117.0
+Guadeloupe,2021,45-54,Women,33023.0
+Guadeloupe,2021,55-64,Women,31689.0
+Guadeloupe,2021,65-74,Women,24454.0
+Guadeloupe,2022,0-24,Men,55407.0
+Guadeloupe,2022,25-34,Men,15082.0
+Guadeloupe,2022,35-44,Men,16190.0
+Guadeloupe,2022,45-54,Men,24131.0
+Guadeloupe,2022,55-64,Men,28590.0
+Guadeloupe,2022,65-74,Men,21283.0
+Guadeloupe,2022,0-24,Women,53168.0
+Guadeloupe,2022,25-34,Women,19772.0
+Guadeloupe,2022,35-44,Women,23588.0
+Guadeloupe,2022,45-54,Women,31894.0
+Guadeloupe,2022,55-64,Women,32726.0
+Guadeloupe,2022,65-74,Women,25562.0
+Guadeloupe,2023,0-24,Men,54333.0
+Guadeloupe,2023,25-34,Men,15153.0
+Guadeloupe,2023,35-44,Men,15804.0
+Guadeloupe,2023,45-54,Men,23473.0
+Guadeloupe,2023,55-64,Men,28913.0
+Guadeloupe,2023,65-74,Men,21966.0
+Guadeloupe,2023,0-24,Women,52001.0
+Guadeloupe,2023,25-34,Women,19669.0
+Guadeloupe,2023,35-44,Women,23393.0
+Guadeloupe,2023,45-54,Women,31090.0
+Guadeloupe,2023,55-64,Women,33271.0
+Guadeloupe,2023,65-74,Women,26218.0
+Martinique,2001,0-24,Men,69623.0
+Martinique,2001,25-34,Men,26311.0
+Martinique,2001,35-44,Men,29452.0
+Martinique,2001,45-54,Men,21256.0
+Martinique,2001,55-64,Men,15820.0
+Martinique,2001,65-74,Men,11926.0
+Martinique,2001,0-24,Women,68743.0
+Martinique,2001,25-34,Women,31057.0
+Martinique,2001,35-44,Women,33850.0
+Martinique,2001,45-54,Women,25047.0
+Martinique,2001,55-64,Women,18079.0
+Martinique,2001,65-74,Women,14607.0
+Martinique,2002,0-24,Men,69644.0
+Martinique,2002,25-34,Men,25007.0
+Martinique,2002,35-44,Men,29711.0
+Martinique,2002,45-54,Men,22138.0
+Martinique,2002,55-64,Men,16157.0
+Martinique,2002,65-74,Men,12329.0
+Martinique,2002,0-24,Women,68905.0
+Martinique,2002,25-34,Women,29890.0
+Martinique,2002,35-44,Women,34584.0
+Martinique,2002,45-54,Women,26086.0
+Martinique,2002,55-64,Women,18491.0
+Martinique,2002,65-74,Women,15027.0
+Martinique,2003,0-24,Men,69632.0
+Martinique,2003,25-34,Men,23586.0
+Martinique,2003,35-44,Men,29890.0
+Martinique,2003,45-54,Men,23061.0
+Martinique,2003,55-64,Men,16636.0
+Martinique,2003,65-74,Men,12589.0
+Martinique,2003,0-24,Women,68952.0
+Martinique,2003,25-34,Women,28544.0
+Martinique,2003,35-44,Women,35263.0
+Martinique,2003,45-54,Women,27140.0
+Martinique,2003,55-64,Women,19044.0
+Martinique,2003,65-74,Women,15375.0
+Martinique,2004,0-24,Men,69649.0
+Martinique,2004,25-34,Men,22224.0
+Martinique,2004,35-44,Men,29849.0
+Martinique,2004,45-54,Men,23864.0
+Martinique,2004,55-64,Men,17339.0
+Martinique,2004,65-74,Men,12848.0
+Martinique,2004,0-24,Women,69068.0
+Martinique,2004,25-34,Women,27174.0
+Martinique,2004,35-44,Women,35834.0
+Martinique,2004,45-54,Women,27995.0
+Martinique,2004,55-64,Women,19768.0
+Martinique,2004,65-74,Women,15634.0
+Martinique,2005,0-24,Men,69518.0
+Martinique,2005,25-34,Men,21254.0
+Martinique,2005,35-44,Men,29292.0
+Martinique,2005,45-54,Men,24801.0
+Martinique,2005,55-64,Men,18148.0
+Martinique,2005,65-74,Men,13046.0
+Martinique,2005,0-24,Women,68827.0
+Martinique,2005,25-34,Women,26345.0
+Martinique,2005,35-44,Women,35867.0
+Martinique,2005,45-54,Women,29092.0
+Martinique,2005,55-64,Women,20535.0
+Martinique,2005,65-74,Women,15908.0
+Martinique,2006,0-24,Men,69704.0
+Martinique,2006,25-34,Men,19955.0
+Martinique,2006,35-44,Men,29241.0
+Martinique,2006,45-54,Men,25478.0
+Martinique,2006,55-64,Men,18496.0
+Martinique,2006,65-74,Men,13450.0
+Martinique,2006,0-24,Women,67784.0
+Martinique,2006,25-34,Women,25378.0
+Martinique,2006,35-44,Women,35947.0
+Martinique,2006,45-54,Women,30058.0
+Martinique,2006,55-64,Women,21409.0
+Martinique,2006,65-74,Women,16351.0
+Martinique,2007,0-24,Men,68841.0
+Martinique,2007,25-34,Men,19194.0
+Martinique,2007,35-44,Men,28603.0
+Martinique,2007,45-54,Men,26281.0
+Martinique,2007,55-64,Men,19058.0
+Martinique,2007,65-74,Men,13401.0
+Martinique,2007,0-24,Women,67820.0
+Martinique,2007,25-34,Women,24321.0
+Martinique,2007,35-44,Women,35936.0
+Martinique,2007,45-54,Women,30639.0
+Martinique,2007,55-64,Women,22135.0
+Martinique,2007,65-74,Women,16431.0
+Martinique,2008,0-24,Men,67595.0
+Martinique,2008,25-34,Men,18312.0
+Martinique,2008,35-44,Men,27593.0
+Martinique,2008,45-54,Men,27159.0
+Martinique,2008,55-64,Men,19959.0
+Martinique,2008,65-74,Men,13907.0
+Martinique,2008,0-24,Women,67208.0
+Martinique,2008,25-34,Women,23530.0
+Martinique,2008,35-44,Women,35362.0
+Martinique,2008,45-54,Women,31536.0
+Martinique,2008,55-64,Women,23013.0
+Martinique,2008,65-74,Women,16753.0
+Martinique,2009,0-24,Men,66370.0
+Martinique,2009,25-34,Men,17834.0
+Martinique,2009,35-44,Men,26644.0
+Martinique,2009,45-54,Men,27825.0
+Martinique,2009,55-64,Men,20416.0
+Martinique,2009,65-74,Men,14194.0
+Martinique,2009,0-24,Women,65946.0
+Martinique,2009,25-34,Women,22667.0
+Martinique,2009,35-44,Women,34307.0
+Martinique,2009,45-54,Women,32392.0
+Martinique,2009,55-64,Women,24090.0
+Martinique,2009,65-74,Women,16959.0
+Martinique,2010,0-24,Men,64712.0
+Martinique,2010,25-34,Men,17056.0
+Martinique,2010,35-44,Men,25534.0
+Martinique,2010,45-54,Men,28214.0
+Martinique,2010,55-64,Men,21233.0
+Martinique,2010,65-74,Men,14530.0
+Martinique,2010,0-24,Women,64070.0
+Martinique,2010,25-34,Women,22148.0
+Martinique,2010,35-44,Women,33465.0
+Martinique,2010,45-54,Women,33245.0
+Martinique,2010,55-64,Women,25025.0
+Martinique,2010,65-74,Women,17237.0
+Martinique,2011,0-24,Men,62718.0
+Martinique,2011,25-34,Men,16439.0
+Martinique,2011,35-44,Men,24378.0
+Martinique,2011,45-54,Men,28734.0
+Martinique,2011,55-64,Men,21811.0
+Martinique,2011,65-74,Men,14916.0
+Martinique,2011,0-24,Women,62014.0
+Martinique,2011,25-34,Women,21702.0
+Martinique,2011,35-44,Women,32036.0
+Martinique,2011,45-54,Women,34312.0
+Martinique,2011,55-64,Women,25788.0
+Martinique,2011,65-74,Women,17771.0
+Martinique,2012,0-24,Men,61167.0
+Martinique,2012,25-34,Men,16029.0
+Martinique,2012,35-44,Men,23246.0
+Martinique,2012,45-54,Men,28820.0
+Martinique,2012,55-64,Men,22298.0
+Martinique,2012,65-74,Men,15127.0
+Martinique,2012,0-24,Women,59957.0
+Martinique,2012,25-34,Women,21133.0
+Martinique,2012,35-44,Women,30773.0
+Martinique,2012,45-54,Women,34569.0
+Martinique,2012,55-64,Women,26530.0
+Martinique,2012,65-74,Women,18095.0
+Martinique,2013,0-24,Men,59921.0
+Martinique,2013,25-34,Men,15683.0
+Martinique,2013,35-44,Men,22128.0
+Martinique,2013,45-54,Men,28967.0
+Martinique,2013,55-64,Men,23200.0
+Martinique,2013,65-74,Men,15495.0
+Martinique,2013,0-24,Women,57991.0
+Martinique,2013,25-34,Women,20532.0
+Martinique,2013,35-44,Women,29444.0
+Martinique,2013,45-54,Women,34956.0
+Martinique,2013,55-64,Women,27375.0
+Martinique,2013,65-74,Women,18318.0
+Martinique,2014,0-24,Men,58720.0
+Martinique,2014,25-34,Men,15805.0
+Martinique,2014,35-44,Men,21017.0
+Martinique,2014,45-54,Men,28976.0
+Martinique,2014,55-64,Men,23949.0
+Martinique,2014,65-74,Men,16074.0
+Martinique,2014,0-24,Women,56189.0
+Martinique,2014,25-34,Women,20334.0
+Martinique,2014,35-44,Women,27620.0
+Martinique,2014,45-54,Women,35502.0
+Martinique,2014,55-64,Women,28249.0
+Martinique,2014,65-74,Women,18895.0
+Martinique,2015,0-24,Men,57339.0
+Martinique,2015,25-34,Men,15891.0
+Martinique,2015,35-44,Men,19777.0
+Martinique,2015,45-54,Men,28767.0
+Martinique,2015,55-64,Men,24546.0
+Martinique,2015,65-74,Men,16533.0
+Martinique,2015,0-24,Women,54717.0
+Martinique,2015,25-34,Women,20261.0
+Martinique,2015,35-44,Women,26388.0
+Martinique,2015,45-54,Women,35068.0
+Martinique,2015,55-64,Women,28787.0
+Martinique,2015,65-74,Women,19601.0
+Martinique,2016,0-24,Men,54918.0
+Martinique,2016,25-34,Men,15794.0
+Martinique,2016,35-44,Men,18391.0
+Martinique,2016,45-54,Men,28271.0
+Martinique,2016,55-64,Men,25388.0
+Martinique,2016,65-74,Men,17116.0
+Martinique,2016,0-24,Women,53195.0
+Martinique,2016,25-34,Women,19856.0
+Martinique,2016,35-44,Women,25086.0
+Martinique,2016,45-54,Women,34770.0
+Martinique,2016,55-64,Women,29299.0
+Martinique,2016,65-74,Women,20217.0
+Martinique,2017,0-24,Men,52873.0
+Martinique,2017,25-34,Men,15330.0
+Martinique,2017,35-44,Men,17141.0
+Martinique,2017,45-54,Men,27437.0
+Martinique,2017,55-64,Men,26434.0
+Martinique,2017,65-74,Men,17859.0
+Martinique,2017,0-24,Women,51411.0
+Martinique,2017,25-34,Women,19652.0
+Martinique,2017,35-44,Women,23528.0
+Martinique,2017,45-54,Women,34373.0
+Martinique,2017,55-64,Women,30152.0
+Martinique,2017,65-74,Women,21148.0
+Martinique,2018,0-24,Men,51291.0
+Martinique,2018,25-34,Men,15257.0
+Martinique,2018,35-44,Men,16358.0
+Martinique,2018,45-54,Men,26533.0
+Martinique,2018,55-64,Men,26919.0
+Martinique,2018,65-74,Men,18386.0
+Martinique,2018,0-24,Women,49736.0
+Martinique,2018,25-34,Women,19476.0
+Martinique,2018,35-44,Women,22568.0
+Martinique,2018,45-54,Women,33926.0
+Martinique,2018,55-64,Women,31005.0
+Martinique,2018,65-74,Women,21509.0
+Martinique,2019,0-24,Men,50214.0
+Martinique,2019,25-34,Men,15067.0
+Martinique,2019,35-44,Men,15699.0
+Martinique,2019,45-54,Men,25452.0
+Martinique,2019,55-64,Men,27237.0
+Martinique,2019,65-74,Men,19009.0
+Martinique,2019,0-24,Women,48817.0
+Martinique,2019,25-34,Women,19133.0
+Martinique,2019,35-44,Women,21703.0
+Martinique,2019,45-54,Women,32554.0
+Martinique,2019,55-64,Women,31479.0
+Martinique,2019,65-74,Women,22409.0
+Martinique,2020,0-24,Men,48728.0
+Martinique,2020,25-34,Men,14907.0
+Martinique,2020,35-44,Men,15329.0
+Martinique,2020,45-54,Men,24356.0
+Martinique,2020,55-64,Men,27511.0
+Martinique,2020,65-74,Men,19672.0
+Martinique,2020,0-24,Women,47518.0
+Martinique,2020,25-34,Women,19231.0
+Martinique,2020,35-44,Women,21004.0
+Martinique,2020,45-54,Women,31426.0
+Martinique,2020,55-64,Women,32148.0
+Martinique,2020,65-74,Women,23181.0
+Martinique,2021,0-24,Men,48275.0
+Martinique,2021,25-34,Men,14622.0
+Martinique,2021,35-44,Men,15261.0
+Martinique,2021,45-54,Men,23566.0
+Martinique,2021,55-64,Men,28019.0
+Martinique,2021,65-74,Men,20145.0
+Martinique,2021,0-24,Women,46780.0
+Martinique,2021,25-34,Women,18965.0
+Martinique,2021,35-44,Women,21068.0
+Martinique,2021,45-54,Women,29936.0
+Martinique,2021,55-64,Women,32908.0
+Martinique,2021,65-74,Women,24241.0
+Martinique,2022,0-24,Men,47273.0
+Martinique,2022,25-34,Men,14634.0
+Martinique,2022,35-44,Men,15147.0
+Martinique,2022,45-54,Men,22881.0
+Martinique,2022,55-64,Men,28536.0
+Martinique,2022,65-74,Men,20827.0
+Martinique,2022,0-24,Women,45937.0
+Martinique,2022,25-34,Women,18812.0
+Martinique,2022,35-44,Women,21340.0
+Martinique,2022,45-54,Women,29249.0
+Martinique,2022,55-64,Women,33228.0
+Martinique,2022,65-74,Women,25313.0
+Martinique,2023,0-24,Men,46436.0
+Martinique,2023,25-34,Men,14408.0
+Martinique,2023,35-44,Men,15302.0
+Martinique,2023,45-54,Men,21576.0
+Martinique,2023,55-64,Men,28808.0
+Martinique,2023,65-74,Men,21540.0
+Martinique,2023,0-24,Women,45037.0
+Martinique,2023,25-34,Women,18596.0
+Martinique,2023,35-44,Women,21492.0
+Martinique,2023,45-54,Women,27881.0
+Martinique,2023,55-64,Women,33622.0
+Martinique,2023,65-74,Women,26027.0
+Mayotte,2014,0-24,Men,66756.0
+Mayotte,2014,25-34,Men,13113.0
+Mayotte,2014,35-44,Men,13433.0
+Mayotte,2014,45-54,Men,7676.0
+Mayotte,2014,55-64,Men,4681.0
+Mayotte,2014,65-74,Men,1894.0
+Mayotte,2014,0-24,Women,68763.0
+Mayotte,2014,25-34,Women,18656.0
+Mayotte,2014,35-44,Women,13985.0
+Mayotte,2014,45-54,Women,6980.0
+Mayotte,2014,55-64,Women,3834.0
+Mayotte,2014,65-74,Women,1849.0
+Mayotte,2015,0-24,Men,68013.0
+Mayotte,2015,25-34,Men,12794.0
+Mayotte,2015,35-44,Men,12930.0
+Mayotte,2015,45-54,Men,8948.0
+Mayotte,2015,55-64,Men,4865.0
+Mayotte,2015,65-74,Men,2107.0
+Mayotte,2015,0-24,Women,71761.0
+Mayotte,2015,25-34,Women,18572.0
+Mayotte,2015,35-44,Women,15428.0
+Mayotte,2015,45-54,Women,8234.0
+Mayotte,2015,55-64,Women,4437.0
+Mayotte,2015,65-74,Women,1979.0
+Mayotte,2016,0-24,Men,70592.0
+Mayotte,2016,25-34,Men,13278.0
+Mayotte,2016,35-44,Men,13419.0
+Mayotte,2016,45-54,Men,9289.0
+Mayotte,2016,55-64,Men,5047.0
+Mayotte,2016,65-74,Men,2188.0
+Mayotte,2016,0-24,Women,74481.0
+Mayotte,2016,25-34,Women,19274.0
+Mayotte,2016,35-44,Women,16013.0
+Mayotte,2016,45-54,Women,8546.0
+Mayotte,2016,55-64,Women,4604.0
+Mayotte,2016,65-74,Women,2055.0
+Mayotte,2017,0-24,Men,73274.0
+Mayotte,2017,25-34,Men,13781.0
+Mayotte,2017,35-44,Men,13929.0
+Mayotte,2017,45-54,Men,9641.0
+Mayotte,2017,55-64,Men,5241.0
+Mayotte,2017,65-74,Men,2272.0
+Mayotte,2017,0-24,Women,77312.0
+Mayotte,2017,25-34,Women,20007.0
+Mayotte,2017,35-44,Women,16622.0
+Mayotte,2017,45-54,Women,8871.0
+Mayotte,2017,55-64,Women,4780.0
+Mayotte,2017,65-74,Women,2134.0
+Mayotte,2018,0-24,Men,76057.0
+Mayotte,2018,25-34,Men,14303.0
+Mayotte,2018,35-44,Men,14456.0
+Mayotte,2018,45-54,Men,10007.0
+Mayotte,2018,55-64,Men,5440.0
+Mayotte,2018,65-74,Men,2357.0
+Mayotte,2018,0-24,Women,80246.0
+Mayotte,2018,25-34,Women,20764.0
+Mayotte,2018,35-44,Women,17252.0
+Mayotte,2018,45-54,Women,9207.0
+Mayotte,2018,55-64,Women,4960.0
+Mayotte,2018,65-74,Women,2215.0
+Mayotte,2019,0-24,Men,78978.0
+Mayotte,2019,25-34,Men,14852.0
+Mayotte,2019,35-44,Men,15012.0
+Mayotte,2019,45-54,Men,10390.0
+Mayotte,2019,55-64,Men,5649.0
+Mayotte,2019,65-74,Men,2446.0
+Mayotte,2019,0-24,Women,83328.0
+Mayotte,2019,25-34,Women,21561.0
+Mayotte,2019,35-44,Women,17914.0
+Mayotte,2019,45-54,Women,9559.0
+Mayotte,2019,55-64,Women,5150.0
+Mayotte,2019,65-74,Women,2299.0
+Mayotte,2020,0-24,Men,81948.0
+Mayotte,2020,25-34,Men,15409.0
+Mayotte,2020,35-44,Men,15576.0
+Mayotte,2020,45-54,Men,10779.0
+Mayotte,2020,55-64,Men,5860.0
+Mayotte,2020,65-74,Men,2536.0
+Mayotte,2020,0-24,Women,86458.0
+Mayotte,2020,25-34,Women,22371.0
+Mayotte,2020,35-44,Women,18586.0
+Mayotte,2020,45-54,Women,9918.0
+Mayotte,2020,55-64,Women,5342.0
+Mayotte,2020,65-74,Women,2385.0
+Mayotte,2021,0-24,Men,84696.0
+Mayotte,2021,25-34,Men,15922.0
+Mayotte,2021,35-44,Men,16095.0
+Mayotte,2021,45-54,Men,11137.0
+Mayotte,2021,55-64,Men,6055.0
+Mayotte,2021,65-74,Men,2621.0
+Mayotte,2021,0-24,Women,89350.0
+Mayotte,2021,25-34,Women,23118.0
+Mayotte,2021,35-44,Women,19206.0
+Mayotte,2021,45-54,Women,10248.0
+Mayotte,2021,55-64,Women,5520.0
+Mayotte,2021,65-74,Women,2465.0
+Mayotte,2022,0-24,Men,87772.0
+Mayotte,2022,25-34,Men,16508.0
+Mayotte,2022,35-44,Men,16687.0
+Mayotte,2022,45-54,Men,11548.0
+Mayotte,2022,55-64,Men,6277.0
+Mayotte,2022,65-74,Men,2719.0
+Mayotte,2022,0-24,Women,92606.0
+Mayotte,2022,25-34,Women,23964.0
+Mayotte,2022,35-44,Women,19908.0
+Mayotte,2022,45-54,Women,10626.0
+Mayotte,2022,55-64,Women,5726.0
+Mayotte,2022,65-74,Women,2553.0
+Mayotte,2023,0-24,Men,90873.0
+Mayotte,2023,25-34,Men,17090.0
+Mayotte,2023,35-44,Men,17278.0
+Mayotte,2023,45-54,Men,11964.0
+Mayotte,2023,55-64,Men,6490.0
+Mayotte,2023,65-74,Men,2816.0
+Mayotte,2023,0-24,Women,95877.0
+Mayotte,2023,25-34,Women,24811.0
+Mayotte,2023,35-44,Women,20610.0
+Mayotte,2023,45-54,Women,11008.0
+Mayotte,2023,55-64,Women,5930.0
+Mayotte,2023,65-74,Women,2650.0
+Reunion,2001,0-24,Men,163802.0
+Reunion,2001,25-34,Men,55703.0
+Reunion,2001,35-44,Men,55702.0
+Reunion,2001,45-54,Men,38088.0
+Reunion,2001,55-64,Men,23438.0
+Reunion,2001,65-74,Men,13441.0
+Reunion,2001,0-24,Women,160228.0
+Reunion,2001,25-34,Women,60334.0
+Reunion,2001,35-44,Women,57899.0
+Reunion,2001,45-54,Women,39003.0
+Reunion,2001,55-64,Women,25096.0
+Reunion,2001,65-74,Women,16629.0
+Reunion,2002,0-24,Men,164647.0
+Reunion,2002,25-34,Men,54154.0
+Reunion,2002,35-44,Men,57612.0
+Reunion,2002,45-54,Men,39684.0
+Reunion,2002,55-64,Men,24297.0
+Reunion,2002,65-74,Men,14164.0
+Reunion,2002,0-24,Women,161196.0
+Reunion,2002,25-34,Women,59481.0
+Reunion,2002,35-44,Women,60040.0
+Reunion,2002,45-54,Women,41020.0
+Reunion,2002,55-64,Women,25899.0
+Reunion,2002,65-74,Women,17366.0
+Reunion,2003,0-24,Men,165329.0
+Reunion,2003,25-34,Men,52781.0
+Reunion,2003,35-44,Men,58980.0
+Reunion,2003,45-54,Men,41178.0
+Reunion,2003,55-64,Men,25423.0
+Reunion,2003,65-74,Men,14782.0
+Reunion,2003,0-24,Women,162235.0
+Reunion,2003,25-34,Women,58489.0
+Reunion,2003,35-44,Women,62091.0
+Reunion,2003,45-54,Women,42933.0
+Reunion,2003,55-64,Women,26910.0
+Reunion,2003,65-74,Women,18034.0
+Reunion,2004,0-24,Men,166390.0
+Reunion,2004,25-34,Men,51726.0
+Reunion,2004,35-44,Men,60140.0
+Reunion,2004,45-54,Men,42727.0
+Reunion,2004,55-64,Men,26365.0
+Reunion,2004,65-74,Men,15327.0
+Reunion,2004,0-24,Women,162976.0
+Reunion,2004,25-34,Women,57747.0
+Reunion,2004,35-44,Women,63930.0
+Reunion,2004,45-54,Women,45034.0
+Reunion,2004,55-64,Women,27807.0
+Reunion,2004,65-74,Women,18717.0
+Reunion,2005,0-24,Men,167333.0
+Reunion,2005,25-34,Men,50957.0
+Reunion,2005,35-44,Men,61060.0
+Reunion,2005,45-54,Men,44214.0
+Reunion,2005,55-64,Men,27761.0
+Reunion,2005,65-74,Men,15857.0
+Reunion,2005,0-24,Women,163797.0
+Reunion,2005,25-34,Women,57315.0
+Reunion,2005,35-44,Women,65494.0
+Reunion,2005,45-54,Women,46920.0
+Reunion,2005,55-64,Women,29169.0
+Reunion,2005,65-74,Women,19258.0
+Reunion,2006,0-24,Men,166967.0
+Reunion,2006,25-34,Men,50454.0
+Reunion,2006,35-44,Men,61676.0
+Reunion,2006,45-54,Men,46085.0
+Reunion,2006,55-64,Men,28782.0
+Reunion,2006,65-74,Men,16551.0
+Reunion,2006,0-24,Women,163650.0
+Reunion,2006,25-34,Women,57678.0
+Reunion,2006,35-44,Women,66322.0
+Reunion,2006,45-54,Women,49046.0
+Reunion,2006,55-64,Women,30530.0
+Reunion,2006,65-74,Women,20450.0
+Reunion,2007,0-24,Men,169230.0
+Reunion,2007,25-34,Men,50328.0
+Reunion,2007,35-44,Men,62215.0
+Reunion,2007,45-54,Men,48126.0
+Reunion,2007,55-64,Men,30042.0
+Reunion,2007,65-74,Men,16656.0
+Reunion,2007,0-24,Women,165034.0
+Reunion,2007,25-34,Women,57776.0
+Reunion,2007,35-44,Women,67461.0
+Reunion,2007,45-54,Women,50932.0
+Reunion,2007,55-64,Women,31372.0
+Reunion,2007,65-74,Women,20730.0
+Reunion,2008,0-24,Men,170961.0
+Reunion,2008,25-34,Men,50256.0
+Reunion,2008,35-44,Men,62330.0
+Reunion,2008,45-54,Men,49965.0
+Reunion,2008,55-64,Men,31843.0
+Reunion,2008,65-74,Men,17672.0
+Reunion,2008,0-24,Women,165805.0
+Reunion,2008,25-34,Women,58591.0
+Reunion,2008,35-44,Women,67672.0
+Reunion,2008,45-54,Women,53032.0
+Reunion,2008,55-64,Women,33452.0
+Reunion,2008,65-74,Women,21767.0
+Reunion,2009,0-24,Men,170996.0
+Reunion,2009,25-34,Men,50206.0
+Reunion,2009,35-44,Men,61138.0
+Reunion,2009,45-54,Men,51941.0
+Reunion,2009,55-64,Men,33625.0
+Reunion,2009,65-74,Men,18354.0
+Reunion,2009,0-24,Women,166343.0
+Reunion,2009,25-34,Women,58443.0
+Reunion,2009,35-44,Women,66836.0
+Reunion,2009,45-54,Women,55005.0
+Reunion,2009,55-64,Women,35023.0
+Reunion,2009,65-74,Women,22546.0
+Reunion,2010,0-24,Men,170554.0
+Reunion,2010,25-34,Men,49845.0
+Reunion,2010,35-44,Men,60051.0
+Reunion,2010,45-54,Men,54069.0
+Reunion,2010,55-64,Men,34928.0
+Reunion,2010,65-74,Men,18888.0
+Reunion,2010,0-24,Women,165107.0
+Reunion,2010,25-34,Women,58427.0
+Reunion,2010,35-44,Women,66337.0
+Reunion,2010,45-54,Women,56694.0
+Reunion,2010,55-64,Women,36687.0
+Reunion,2010,65-74,Women,22744.0
+Reunion,2011,0-24,Men,169055.0
+Reunion,2011,25-34,Men,49820.0
+Reunion,2011,35-44,Men,58780.0
+Reunion,2011,45-54,Men,55889.0
+Reunion,2011,55-64,Men,37527.0
+Reunion,2011,65-74,Men,19662.0
+Reunion,2011,0-24,Women,163761.0
+Reunion,2011,25-34,Women,58250.0
+Reunion,2011,35-44,Women,65404.0
+Reunion,2011,45-54,Women,58997.0
+Reunion,2011,55-64,Women,39205.0
+Reunion,2011,65-74,Women,23403.0
+Reunion,2012,0-24,Men,167776.0
+Reunion,2012,25-34,Men,49402.0
+Reunion,2012,35-44,Men,57612.0
+Reunion,2012,45-54,Men,57499.0
+Reunion,2012,55-64,Men,39258.0
+Reunion,2012,65-74,Men,20701.0
+Reunion,2012,0-24,Women,162463.0
+Reunion,2012,25-34,Women,57321.0
+Reunion,2012,35-44,Women,64359.0
+Reunion,2012,45-54,Women,61322.0
+Reunion,2012,55-64,Women,41153.0
+Reunion,2012,65-74,Women,24242.0
+Reunion,2013,0-24,Men,165710.0
+Reunion,2013,25-34,Men,48624.0
+Reunion,2013,35-44,Men,56507.0
+Reunion,2013,45-54,Men,58533.0
+Reunion,2013,55-64,Men,40808.0
+Reunion,2013,65-74,Men,21658.0
+Reunion,2013,0-24,Women,160804.0
+Reunion,2013,25-34,Women,56598.0
+Reunion,2013,35-44,Women,63082.0
+Reunion,2013,45-54,Women,62774.0
+Reunion,2013,55-64,Women,42932.0
+Reunion,2013,65-74,Women,24816.0
+Reunion,2014,0-24,Men,166347.0
+Reunion,2014,25-34,Men,48094.0
+Reunion,2014,35-44,Men,54993.0
+Reunion,2014,45-54,Men,60471.0
+Reunion,2014,55-64,Men,42339.0
+Reunion,2014,65-74,Men,22476.0
+Reunion,2014,0-24,Women,160280.0
+Reunion,2014,25-34,Women,56728.0
+Reunion,2014,35-44,Women,62309.0
+Reunion,2014,45-54,Women,64104.0
+Reunion,2014,55-64,Women,45081.0
+Reunion,2014,65-74,Women,25542.0
+Reunion,2015,0-24,Men,166531.0
+Reunion,2015,25-34,Men,48131.0
+Reunion,2015,35-44,Men,53937.0
+Reunion,2015,45-54,Men,61044.0
+Reunion,2015,55-64,Men,44230.0
+Reunion,2015,65-74,Men,23826.0
+Reunion,2015,0-24,Women,159983.0
+Reunion,2015,25-34,Women,56545.0
+Reunion,2015,35-44,Women,61981.0
+Reunion,2015,45-54,Women,65286.0
+Reunion,2015,55-64,Women,47255.0
+Reunion,2015,65-74,Women,26913.0
+Reunion,2016,0-24,Men,163834.0
+Reunion,2016,25-34,Men,47257.0
+Reunion,2016,35-44,Men,53257.0
+Reunion,2016,45-54,Men,61715.0
+Reunion,2016,55-64,Men,45573.0
+Reunion,2016,65-74,Men,24941.0
+Reunion,2016,0-24,Women,158581.0
+Reunion,2016,25-34,Women,55918.0
+Reunion,2016,35-44,Women,62014.0
+Reunion,2016,45-54,Women,65597.0
+Reunion,2016,55-64,Women,49036.0
+Reunion,2016,65-74,Women,28252.0
+Reunion,2017,0-24,Men,160597.0
+Reunion,2017,25-34,Men,46541.0
+Reunion,2017,35-44,Men,51703.0
+Reunion,2017,45-54,Men,61400.0
+Reunion,2017,55-64,Men,47651.0
+Reunion,2017,65-74,Men,26365.0
+Reunion,2017,0-24,Women,155993.0
+Reunion,2017,25-34,Women,56230.0
+Reunion,2017,35-44,Women,61352.0
+Reunion,2017,45-54,Women,66027.0
+Reunion,2017,55-64,Women,51212.0
+Reunion,2017,65-74,Women,29841.0
+Reunion,2018,0-24,Men,158591.0
+Reunion,2018,25-34,Men,47106.0
+Reunion,2018,35-44,Men,50433.0
+Reunion,2018,45-54,Men,61498.0
+Reunion,2018,55-64,Men,48674.0
+Reunion,2018,65-74,Men,27575.0
+Reunion,2018,0-24,Women,155169.0
+Reunion,2018,25-34,Women,56091.0
+Reunion,2018,35-44,Women,60941.0
+Reunion,2018,45-54,Women,65747.0
+Reunion,2018,55-64,Women,52465.0
+Reunion,2018,65-74,Women,31346.0
+Reunion,2019,0-24,Men,157315.0
+Reunion,2019,25-34,Men,47040.0
+Reunion,2019,35-44,Men,49981.0
+Reunion,2019,45-54,Men,60204.0
+Reunion,2019,55-64,Men,50789.0
+Reunion,2019,65-74,Men,29644.0
+Reunion,2019,0-24,Women,154072.0
+Reunion,2019,25-34,Women,56116.0
+Reunion,2019,35-44,Women,60260.0
+Reunion,2019,45-54,Women,65572.0
+Reunion,2019,55-64,Women,54350.0
+Reunion,2019,65-74,Women,33496.0
+Reunion,2020,0-24,Men,155433.0
+Reunion,2020,25-34,Men,46189.0
+Reunion,2020,35-44,Men,49757.0
+Reunion,2020,45-54,Men,58686.0
+Reunion,2020,55-64,Men,53161.0
+Reunion,2020,65-74,Men,31469.0
+Reunion,2020,0-24,Women,151996.0
+Reunion,2020,25-34,Women,55858.0
+Reunion,2020,35-44,Women,60263.0
+Reunion,2020,45-54,Women,64409.0
+Reunion,2020,55-64,Women,56300.0
+Reunion,2020,65-74,Women,35431.0
+Reunion,2021,0-24,Men,155591.0
+Reunion,2021,25-34,Men,45860.0
+Reunion,2021,35-44,Men,49654.0
+Reunion,2021,45-54,Men,57795.0
+Reunion,2021,55-64,Men,55016.0
+Reunion,2021,65-74,Men,33265.0
+Reunion,2021,0-24,Women,152123.0
+Reunion,2021,25-34,Women,55744.0
+Reunion,2021,35-44,Women,61132.0
+Reunion,2021,45-54,Women,63572.0
+Reunion,2021,55-64,Women,58572.0
+Reunion,2021,65-74,Women,37297.0
+Reunion,2022,0-24,Men,155003.0
+Reunion,2022,25-34,Men,45570.0
+Reunion,2022,35-44,Men,50349.0
+Reunion,2022,45-54,Men,57447.0
+Reunion,2022,55-64,Men,57163.0
+Reunion,2022,65-74,Men,34869.0
+Reunion,2022,0-24,Women,152303.0
+Reunion,2022,25-34,Women,55277.0
+Reunion,2022,35-44,Women,61564.0
+Reunion,2022,45-54,Women,63726.0
+Reunion,2022,55-64,Women,60216.0
+Reunion,2022,65-74,Women,39585.0
+Reunion,2023,0-24,Men,154082.0
+Reunion,2023,25-34,Men,45235.0
+Reunion,2023,35-44,Men,50232.0
+Reunion,2023,45-54,Men,56545.0
+Reunion,2023,55-64,Men,58764.0
+Reunion,2023,65-74,Men,36446.0
+Reunion,2023,0-24,Women,151470.0
+Reunion,2023,25-34,Women,55285.0
+Reunion,2023,35-44,Women,61735.0
+Reunion,2023,45-54,Women,63019.0
+Reunion,2023,55-64,Women,61850.0
+Reunion,2023,65-74,Women,41256.0

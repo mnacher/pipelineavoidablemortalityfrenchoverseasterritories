@@ -1,7 +1,7 @@
-territory,poverty_rate_pct,population_thousand,median_age,yll_std_per100k,yll_period
-Martinique,33.0,355,46,8800,2001-2023
-Guadeloupe,34.0,380,44,8266,2001-2023
-Reunion,42.0,870,38,9277,2001-2023
-French Guiana,53.0,287,25,8282,2001-2023
-Mayotte,77.0,305,17,9513,2011-2023 (as labelled in the first submission)
-France,14.0,63500,42,7995,2001-2023
+territory,poverty_rate_pct,population_2020_thousand,population_0_74_2020_thousand,median_age_2020,premature_yll_std_per100k,period
+Martinique,33.0,361.2,325.0,47.7,5252.1,2001-2023
+Guadeloupe,34.0,383.6,349.8,45.6,6388.0,2001-2023
+Reunion,42.0,863.1,819.0,37.0,6265.3,2001-2023
+French Guiana,53.0,285.1,279.2,26.0,6978.1,2001-2023
+Mayotte,77.0,279.7,277.2,18.1,7021.9,2014-2023
+France,14.0,65269.2,59045.6,42.2,4811.2,2001-2023

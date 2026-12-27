@@ -2,9 +2,13 @@
  "n_draws": 10000,
  "seed": 42,
  "vsly_eur": 135000,
+ "vsly_price_year": "2024 euros (Quinet 2013 value of 115,000 EUR in 2010 euros, updated by +17.4% consumer prices 2010-2024)",
+ "valuation_population": "INSEE estimate of the population aged 0-74 years on 1 January 2020 (same age range as the standardised rate)",
  "first_year": 2001,
  "last_year": 2023,
+ "life_loss_primary": "years_lost_to_75",
+ "life_loss_sensitivity": "e_x_gbd2019_frontier",
  "poverty_draw": "Normal(mean, sd) clipped to [0,1]",
- "fraction_clip": "clipped to [0,1]",
+ "capping": "per draw and cause group: B* = min(B, 1 - A), C = 1 - A - B*; A never changed",
  "random_streams": "numpy default_rng([seed, k]), k = position of the territory in _common.TERRITORIES"
 }

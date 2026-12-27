@@ -1,6 +1,6 @@
-territory,poverty_pct,B_pct,B_cost_meur,B_cost_lo,B_cost_hi,effective_alpha_pp
-Martinique,33.0,8.053,339.611,277.916,405.141,24.402
-Guadeloupe,34.0,8.455,358.513,293.581,424.086,24.866
-Reunion,42.0,11.221,1222.602,1008.163,1449.386,26.716
-French Guiana,53.0,19.151,614.521,501.701,734.878,36.133
-Mayotte,77.0,23.265,911.268,746.289,1085.245,30.214
+territory,poverty_pct,B_pct,B_value_meur,B_value_lo,B_value_hi,effective_alpha_pp
+Martinique,33.0,8.053,185.568,151.857,221.374,24.402
+Guadeloupe,34.0,8.455,255.009,208.823,301.65,24.866
+Reunion,42.0,11.221,777.241,640.916,921.413,26.716
+French Guiana,53.0,19.151,503.723,411.245,602.38,36.133
+Mayotte,77.0,23.265,611.256,500.593,727.956,30.214

@@ -1,0 +1,21 @@
+chapter,deaths_all_headings,whole,weighted,in_study_groups,study_group
+1,875.0,464.0,565.1,True,Infectious
+2,2490.0,1357.0,1472.46,True,Cancers
+3,103.0,0.0,10.3,False,not in the twelve groups
+4,550.0,338.0,363.44,True,Metabolic
+5,213.0,126.0,131.0,True,Mental
+6,364.0,0.0,9.87,True,Nervous
+7,2044.0,1133.0,1337.39,True,Circulatory
+8,395.0,227.0,314.36,True,Respiratory
+9,492.0,11.0,219.87,True,Digestive
+10,26.0,0.0,0.26,False,not in the twelve groups
+11,64.0,0.0,0.0,False,not in the twelve groups
+12,165.0,0.0,87.8,True,Renal
+13,42.0,42.0,42.0,False,not in the twelve groups
+14,674.0,674.0,674.0,True,Perinatal
+15,337.0,0.0,43.81,False,not in the twelve groups
+16,2018.0,0.0,20.18,False,not in the twelve groups
+17,2569.0,435.0,2505.57,True,External
+18,227.0,0.0,74.91,True,COVID19
+all,13648.0,4807.0,7872.32,,all leaf headings
+12 groups,11058.0,4765.0,7755.77,True,the twelve study groups
