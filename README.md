@@ -73,3 +73,7 @@ the main outcome is chapter-level and includes non-avoidable causes (step 09 qua
 the model allocates, it does not estimate intervention effects.
 
 Licence: MIT (see `LICENSE`).
+
+## Parameter profile labels
+
+Parameter ranges are grouped in neutral profiles, P1 (Martinique, Guadeloupe, French Guiana), P2 (Reunion), P3 (Mayotte) and P0 (mainland France reference), listed in `config/parameter_profiles.csv`. They replace the earlier labels AMR-B, EUR-B/AFR-D hybrid, AFR-D and EUR-B, which resembled WHO subregion names but are not WHO or GBD classifications. The ranges themselves are unchanged author assumptions, so no result changes; only Table S6 of the workbook gains a `profile` column.

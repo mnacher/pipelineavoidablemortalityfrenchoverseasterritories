@@ -138,9 +138,11 @@ S5 = pd.DataFrame([
 sheet("S5_France_reference", "Table S5. The mainland France reference", "Within this paper mainland France = main-analysis value; the ratios depend strongly on it (Table S13).", S5)
 
 S6 = pd.read_csv(CFG / "parameter_bounds.csv").drop(columns="status")
+S6 = S6.merge(pd.read_csv(CFG / "parameter_profiles.csv")[["territory", "profile"]], on="territory", how="left")
 S6["territory"] = nm(S6.territory)
+S6 = S6[["territory", "profile"] + [c for c in S6.columns if c not in ("territory", "profile")]]
 sheet("S6_Parameters", "Table S6. Base and alpha ranges (uniform) by territory and cause group",
-      "AUTHOR ASSUMPTIONS, not estimates: no derivation from the GBD or from published attributable fractions could be reconstructed. Alpha and base ranges differ by territory; alpha is highest in French Guiana and Mayotte. Labels AMR-B, EUR-B/AFR-D, AFR-D are descriptive names of the authors' profiles, not WHO or GBD classifications.", S6)
+      "AUTHOR ASSUMPTIONS, not estimates: no derivation from the GBD or from published attributable fractions could be reconstructed. Alpha and base ranges differ by territory; alpha is highest in French Guiana and Mayotte. Profile labels P1 (Martinique, Guadeloupe, French Guiana), P2 (Reunion), P3 (Mayotte) and P0 (mainland France reference) are neutral names for the authors' assumed ranges, not WHO or GBD classifications; they replace the earlier labels AMR-B, EUR-B/AFR-D hybrid, AFR-D and EUR-B (config/parameter_profiles.csv).", S6)
 S7 = pd.read_csv(CFG / "poverty_inputs.csv")
 S7["territory"] = nm(S7.territory)
 sheet("S7_Poverty", "Table S7. Poverty inputs", "2017, 60% of the national median living standard (Insee Première 1804). One value per territory for the whole period (a cross-sectional scenario input, not a time-varying exposure). SDs are assumed.",
