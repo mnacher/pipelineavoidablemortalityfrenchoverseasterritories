@@ -10,8 +10,8 @@ authors:
     given-names: Cyril
   - family-names: Adenis
     given-names: Antoine
-version: "3.0"
-date-released: "2026-12-27"
+version: "3.0.1"
+date-released: "2026-12-31"
 repository-code: "https://github.com/mnacher/pipelineavoidablemortalityfrenchoverseasterritories"
 doi: "10.5281/zenodo.25571356"
 license: MIT
